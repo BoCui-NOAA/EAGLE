@@ -1,19 +1,20 @@
 # Ursa spack-stack-1.9.2 (ue-oneapi-2024.2.1)
 export stack_oneapi_ver=2024.2.1
 export stack_mpi_ver=2021.13
+export cmake_ver=3.27.9
 
 export netcdf_c_ver=4.9.2
 export netcdf_fortran_ver=4.6.1
-#export libaec_ver=1.0.6    
-export ip_ver=5.1.0        
-export g2c_ver=2.1.0      
+export ip_ver=5.1.0
+export g2c_ver=2.1.0
 export jasper_ver=2.0.32
 export libpng_ver=1.6.37
 export zlib_ver=1.2.13
+export libjpeg_ver=2.1.0
+
 export wgrib2_ver=3.6.0
 export python_ver=3.11.7
-export grib_util_ver=1.5.0
+export grib_util_ver=1.4.0
 export prod_util_ver=2.1.1
-#export libjpeg_turbo_ver=2.1.0 
 
 export gefs_ver="v12.3"
