@@ -15,12 +15,12 @@ export pgm=aigefs_ensstat
 #  calculate ensemble mean and spread
 #---------------------------------------
 
-#hourlist="000 006 012 018 024 030 036 042 048 \
-#          054 060 066 072 078 084 090 096 102 \
-#          108 114 120 126 132 138 144 150 156 \
-#          162 168 174 180 186 192 198 204 210 \
-#          216 222 228 234 240 246 252 258 264 270 276 282 288 294 300 \
-#          306 312 318 324 330 336 342 348 354 360 366 372 378 384"
+hourlist="000 006 012 018 024 030 036 042 048 \
+          054 060 066 072 078 084 090 096 102 \
+          108 114 120 126 132 138 144 150 156 \
+          162 168 174 180 186 192 198 204 210 \
+          216 222 228 234 240 246 252 258 264 270 276 282 288 294 300 \
+          306 312 318 324 330 336 342 348 354 360 366 372 378 384"
 
 memberlist="000 001 002 003 004 005 006 007 008 009 010 \
             011 012 013 014 015 016 017 018 019 020 \
@@ -32,10 +32,10 @@ memberlist="000 001 002 003 004 005 006 007 008 009 010 \
 
 for prod in pres sfc; do
   nfhrs=$fh
-  #for nfhrs in $hourlist
-  #do
+  for nfhrs in $hourlist
+  do
   
-  #rm namin_avgspr_${nfhrs}
+  rm namin_avgspr_${nfhrs}
   
     echo " &namens" >>namin_avgspr_${prod}_${nfhrs}
   
@@ -62,27 +62,25 @@ for prod in pres sfc; do
       export err=1; err_chk
     fi
   
-  #done
+  done
   
-  #if [ -s poescript_avgspr ]; then
-  #  rm poescript_avgspr
-  #fi
+  if [ -s poescript_avgspr ]; then
+    rm poescript_avgspr
+  fi
   
-  #for nfhrs in $hourlist; do
-  #  echo "$EXECaigefs/${pgm} <namin_avgspr_${prod}_${nfhrs} > $pgmout.${nfhrs}_avgspr_${prod}" >> poescript_avgspr
-  #done
+  for nfhrs in $hourlist; do
+    echo "$EXECaigefs/${pgm} <namin_avgspr_${prod}_${nfhrs} > $pgmout.${nfhrs}_avgspr_${prod}" >> poescript_avgspr
+  done
   
-  #chmod +x poescript_avgspr
+  chmod +x poescript_avgspr
   startmsg
-  #$APRUN poescript_avgspr
-  $EXECaigefs/${pgm} <namin_avgspr_${prod}_${nfhrs} > $pgmout.${nfhrs}_avgspr_${prod}
+  $APRUN poescript_avgspr
+  #$EXECaigefs/${pgm} <namin_avgspr_${prod}_${nfhrs} > $pgmout.${nfhrs}_avgspr_${prod}
   export err=$?; err_chk
   
-  wait
-  
   if [ "$SENDCOM" = "YES" ]; then
-    #for nfhrs in $hourlist
-    #do
+    for nfhrs in $hourlist
+    do
       file=aigefs.t${cyc}z.${prod}.avg.f$nfhrs.grib2
       if [ -s $file ]; then
         cpfs $file $COMOUT/
@@ -108,7 +106,7 @@ for prod in pres sfc; do
       else
         echo "Warning $file missing"
       fi
-    #done
+    done
   fi
 done
 

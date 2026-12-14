@@ -1,0 +1,138 @@
+#!/usr/bin/env bash
+#########################################################################
+# Name: JAIGEFS_ENSSTAT
+# Calculate AIGEFS Ensemble Probability Forecast, Ensemble Mean & Spread
+########################################################################
+
+set -xa
+
+###################################
+# Specify NET, RUN, and model names
+###################################
+
+export NET=${NET:-aigefs}
+export RUN=${RUN:-aigefs}
+
+export PS4='+ $SECONDS + '
+date
+
+#######################################################
+# Obtain unique process id and create working directory
+########################################################
+
+export pid=${pid:-${SLURM_JOB_ID:-$$}}
+export jobid=${jobid:-${job}.${pid}}
+#export DATA=${DATA:-${DATAROOT:?}/${jobid}}
+export DATA=$DATAROOT/${job}.${pid}                      
+
+mkdir -p "${DATA}"
+cd "${DATA}"
+
+########################################
+# Determine job output and logging names
+########################################
+
+export outid="LL${job}"
+export pgmout="OUTPUT.${pid}"
+export pgmerr=errfile
+export cycle=t${cyc}z
+
+export jlogfile=${jlogfile:-${logfile:-${DATA}/jlogfile.${job}.${pid}}}
+
+###############################
+# Output transfer & alert flags
+###############################
+
+export SENDCOM=${SENDCOM:-YES}
+export SENDDBN=${SENDDBN:-NO}
+export SENDECF=${SENDECF:-NO}
+export KEEPDATA=${KEEPDATA:-NO}
+
+###########################################
+# Specify execution and package directories
+###########################################
+
+export HOMEaigefs=${HOMEaigefs:-${PACKAGEROOT}/aigefs.${aigefs_ver}}
+export EXECaigefs=${EXECaigefs:-$HOMEaigefs/exec}
+#export FIXaigefs=${FIXaigefs:-$HOMEaigefs/fix}
+#export USHaigefs=${USHaigefs:-$HOMEaigefs/ush}
+
+####################################
+# Specify Ursa MPI / OpenMP defaults
+####################################
+
+export OMP_NUM_THREADS=${OMP_NUM_THREADS:-1}
+export APRUN=${APRUN:-"srun"}
+
+####################################
+# Run setpdy.sh to populate PDY, PDYm1, PDYm2, ... 
+####################################
+
+setpdy.sh
+source ./PDY
+
+#####################################
+# Define COM input/output directories
+#####################################
+
+### WCOSS2
+# for individual member ensstat job
+#export COMIN=${COMIN:-$(compath.py ${envir}/$NET/$aigefs_ver)}/$RUN.$PDY/$cyc
+#export COMOUT=${COMOUT:-$(compath.py -o $NET/$aigefs_ver/$RUN.$PDY)}/${cyc}/ensstat/products/atmos/grib2
+###
+
+#export COMROOT=${COMROOT:-/scratch3/NCEPDEV/stmp/${USER}/com}
+#export COMIN=${COMIN:-${COMROOT}/${NET}/${aigefs_ver}/${RUN}.${PDY}/${cyc}}
+#export COMOUT=${COMOUT:-${COMROOT}/${NET}/${aigefs_ver}/${RUN}.${PDY}/${cyc}/ensstat/products/atmos/grib2}
+
+export COMIN=${COMIN:-$(compath.py ${envir}/$NET/$aigefs_ver)}/$RUN.$PDY/$cyc
+export COMOUT=${COMOUT:-$(compath.py -o $NET/$aigefs_ver/$RUN.$PDY)}/${cyc}/ensstat/products/atmos/grib2
+
+mkdir -m 775 -p "${COMOUT}"
+
+msg="HAS BEGUN on $(hostname)"
+postmsg "${jlogfile}" "${msg}"
+
+#####################
+# Execute the scripts
+#####################
+
+#####################################
+#  calculate ensemble mean and spread
+#####################################
+
+#export DATAHOLD=$DATA
+
+#export DATA=$DATAHOLD/dir_avgspr
+#mkdir -p $DATA
+#cd $DATA
+
+$HOMEaigefs/scripts/exaigefs_ens_avgspr.sh
+export err=$?; err_chk
+
+#cat $DATAHOLD/dir_avgspr_bc/$pgmout.360_avgspr
+#cat $DATAHOLD/dir_avgspr/$pgmout.360_avgspr
+
+# Print exec output
+if [ -e ${pgmout}.${fh}_avgspr_pres ]; then
+  cat ${pgmout}.${fh}_avgspr_pres
+fi
+if [ -e ${pgmout}.${fh}_avgspr_sfc ]; then
+  cat ${pgmout}.${fh}_avgspr_sfc
+fi
+
+
+msg="JOB COMPLETED NORMALLY"
+postmsg "$jlogfile" "$msg"
+
+########################################
+# Remove the Temporary working directory
+########################################
+
+if [ $KEEPDATA != YES ]; then
+  cd $DATAROOT
+  rm -rf $DATA
+  rm -rf $DATAHOLD
+fi
+
+date

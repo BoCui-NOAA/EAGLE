@@ -18,7 +18,7 @@ source ${HOMEaigefs}/versions/run.ver
 
 cd "${SLURM_SUBMIT_DIR:-$(pwd)}"
 
-export model=aigefs
+export RUN=aigefs
 
 ### Specify computation resources
 export MP_LABELIO=yes
@@ -45,12 +45,12 @@ ulimit -s unlimited
 ulimit -c 0
 
 ### Specify forecast start time and cycle
-export PDY=20261118
+export PDY=20261213
 export cyc=00
 export envir=prod
 export job=aigefs_ensstat_${PDY}${cyc}
-export pid=${SLURM_JOB_ID:-$$}
-export jobid=${job}.${pid}
+#export pid=${SLURM_JOB_ID:-$$}
+#export jobid=${job}.${pid}
 
 ### Specify working and output directories
 export DATAROOT=/scratch3/NCEPDEV/stmp/$USER/tmpnwprd
@@ -65,8 +65,11 @@ msg="Starting aigefs_ensstat test on Ursa"
 postmsg "$logfile" "$msg"
 
 ### Specify data input and output directories
-export COMIN=/scratch4/NAGAPE/gpu-ai4wp/Jianjun.Liu/AI4WP/oper/aigefs_v2.1/data/forecasts/grib2/0p25
-export COMOUT=/scratch3/NCEPDEV/stmp/$USER/com/aigefs/v2.1/aigefs.$PDY
+
+export COMROOT=/scratch4/NAGAPE/gpu-ai4wp/Jianjun.Liu/AI4WP/oper/aigefs_v2.1/data/forecasts/grib2/0p25
+export COMIN=${COMROOT}
+export COMOUT=/scratch3/NCEPDEV/stmp/$USER/com/${RUN}/v2.1/aigefs.${PDY}
+#export COMOUT=/scratch3/NCEPDEV/stmp/$USER/com/aigefs/v2.1/aigefs.$PDY/$cyc/ensstat/products/atmos/grib2
 
 mkdir -p "${COMOUT}"
 
@@ -74,5 +77,6 @@ export KEEPDATA=YES
 export SENDCOM=YES
 export SENDDBN=NO
 
-# Execute NCEP J-job
+# Execute the J-job
+
 ${HOMEaigefs}/jobs/JAIGEFS_ENSSTAT

@@ -37,6 +37,15 @@ load(pathJoin("ip", ip_ver))
 local g2c_ver = os.getenv("g2c_ver") or "2.1.0"
 load(pathJoin("g2c", g2c_ver))
 
+local g2_ver = os.getenv("g2_ver") or "3.5.1"
+load(pathJoin("g2", g2_ver))
+
+local w3emc_ver = os.getenv("w3emc_ver") or "2.10.0"
+load(pathJoin("w3emc", w3emc_ver))
+
+local bacio_ver = os.getenv("bacio_ver") or "2.4.1"
+load(pathJoin("bacio", bacio_ver))
+
 setenv("CC", "mpiicx")
 setenv("CXX", "mpiicpx")
 setenv("FC", "mpiifx")
