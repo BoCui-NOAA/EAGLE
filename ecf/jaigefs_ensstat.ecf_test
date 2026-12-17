@@ -1,0 +1,82 @@
+#!/bin/bash
+#SBATCH -J aigefs_ensstat
+#SBATCH -A ovp
+#SBATCH -p u1-compute
+#SBATCH -q batch
+#SBATCH -t 00:30:00
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=65
+#SBATCH --cpus-per-task=1
+#SBATCH --exclusive
+#SBATCH -o aigefs_ensstat_%j.out
+#SBATCH -e aigefs_ensstat_%j.err
+
+# Specify package home directory and run version file
+#export HOMEaigefs=/home/$USER/ovp/aigefs.v2.1.0
+export HOMEaigefs=/home/$USER/ovp/git/EAGLE_BoCui   
+source ${HOMEaigefs}/versions/run.ver
+
+cd "${SLURM_SUBMIT_DIR:-$(pwd)}"
+
+export RUN=aigefs
+
+### Specify computation resources
+export MP_LABELIO=yes
+export threads=1
+export OMP_NUM_THREADS=$threads
+export APRUN="srun -n ${SLURM_NTASKS:-65} --cpu-bind=cores --multi-prog"
+
+echo "Starting time: $(date)"
+
+### Initialize Lmod and load Ursa spack-stack-1.9.2 modules
+source $MODULESHOME/init/bash
+module purge
+module use /contrib/spack-stack/spack-stack-1.9.2/envs/ue-oneapi-2024.2.1/install/modulefiles/Core
+module load stack-oneapi/${stack_oneapi_ver}
+module load stack-intel-oneapi-mpi/${stack_mpi_ver}
+module load prod_util/${prod_util_ver}
+module load libjpeg/${libjpeg_ver}
+module load grib-util/${grib_util_ver}
+module load wgrib2/${wgrib2_ver}
+module list
+
+### Prevent Fortran stack overflows and large core dumps on Ursa compute nodes
+ulimit -s unlimited
+ulimit -c 0
+
+### Specify forecast start time and cycle
+export PDY=20261215
+export cyc=00
+export envir=prod
+export job=aigefs_ensstat_${PDY}${cyc}
+
+### Specify working and output directories
+export DATAROOT=/scratch3/NCEPDEV/stmp/$USER/tmpnwprd
+export DATA=${DATAROOT}/${jobid}
+
+export logfile=${SLURM_SUBMIT_DIR:-$DATA}/${jobid}.log
+msg="Starting aigefs_ensstat test on Ursa"
+postmsg "$logfile" "$msg"
+
+### Specify data input and output directories
+
+# Forecast input directory
+export COMIN=/scratch4/NAGAPE/gpu-ai4wp/Jianjun.Liu/AI4WP/oper/aigefs_v2.1/data/forecasts/grib2/0p25
+
+# Date table directory
+# IMPORTANT: Set this to the actual directory containing date/t00z
+export COMROOT=${COMIN}/aigefs.${PDY}
+#export COMDATEROOT=${COMIN}/aigefs.${PDY}
+
+# Output directory
+export COMOUT=/scratch3/NCEPDEV/stmp/$USER/com/${RUN}/v2.1/aigefs.${PDY}
+
+mkdir -p "${COMOUT}"
+
+export KEEPDATA=YES
+export SENDCOM=YES
+export SENDDBN=NO
+
+# Execute the J-job
+
+${HOMEaigefs}/jobs/JAIGEFS_ENSSTAT

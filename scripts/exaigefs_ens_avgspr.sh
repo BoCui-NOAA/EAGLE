@@ -35,7 +35,9 @@ for prod in pres sfc; do
   for nfhrs in $hourlist
   do
   
-  rm namin_avgspr_${nfhrs}
+    if [ -s namin_avgspr_${nfhrs} ]; then
+      rm namin_avgspr_${nfhrs}
+    fi
   
     echo " &namens" >>namin_avgspr_${prod}_${nfhrs}
   
@@ -68,11 +70,19 @@ for prod in pres sfc; do
     rm poescript_avgspr
   fi
   
-  for nfhrs in $hourlist; do
-    echo "$EXECaigefs/${pgm} <namin_avgspr_${prod}_${nfhrs} > $pgmout.${nfhrs}_avgspr_${prod}" >> poescript_avgspr
-  done
+taskid=0
+> poescript_avgspr
+
+for nfhrs in $hourlist; do
+  cat >> poescript_avgspr << EOF
+  $taskid /bin/bash -c '$EXECaigefs/${pgm} < namin_avgspr_${prod}_${nfhrs} > $pgmout.${nfhrs}_avgspr_${prod}'
+EOF
+  ((taskid++))
+done
+
+# nprocs=$(echo "$hourlist" | wc -w)
+# srun -n "$nprocs" --cpu-bind=cores --multi-prog poescript_avgspr
   
-  chmod +x poescript_avgspr
   startmsg
   $APRUN poescript_avgspr
   #$EXECaigefs/${pgm} <namin_avgspr_${prod}_${nfhrs} > $pgmout.${nfhrs}_avgspr_${prod}

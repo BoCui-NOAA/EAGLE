@@ -1,0 +1,32 @@
+12/14 17:46:20Z -Starting aigefs_ensstat test on Ursa
+12/14 17:46:20Z aigefs_ensstat_2026121300.29071332-HAS BEGUN on u04c22
+12/14 18:01:21Z -Starting aigefs_ensstat test on Ursa
+12/14 18:01:21Z aigefs_ensstat_2026121300.29071638-HAS BEGUN on u13c28
+12/14 18:13:09Z -Starting aigefs_ensstat test on Ursa
+12/14 18:13:09Z aigefs_ensstat_2026121300.29073432-HAS BEGUN on u03c19
+12/15 19:42:17Z -Starting aigefs_ensstat test on Ursa
+12/15 19:42:17Z aigefs_ensstat_2026121400.29158057-HAS BEGUN on u10c09
+12/15 20:16:01Z -Starting aigefs_ensstat test on Ursa
+12/15 20:16:01Z aigefs_ensstat_2026121400.29161055-HAS BEGUN on u01c26
+12/15 20:17:37Z aigefs_ensstat_2026121400.29161055-JOB COMPLETED NORMALLY
+12/17 20:08:18Z -Starting aigefs_ensstat test on Ursa
+12/17 20:08:18Z aigefs_ensstat_2026121600.29284329-HAS BEGUN on u14c02
+12/17 20:15:31Z -Starting aigefs_ensstat test on Ursa
+12/17 20:15:31Z aigefs_ensstat_2026121600.29284478-HAS BEGUN on u19c13
+12/17 20:23:46Z -Starting aigefs_ensstat test on Ursa
+12/17 20:23:46Z aigefs_ensstat_2026121600.29284736-HAS BEGUN on u09c28
+12/17 20:34:10Z -Starting aigefs_ensstat test on Ursa
+12/17 20:34:10Z aigefs_ensstat_2026121500.29284867-HAS BEGUN on u14c07
+12/17 20:38:19Z -Starting aigefs_ensstat test on Ursa
+12/17 20:38:20Z aigefs_ensstat_2026121600.29285034-HAS BEGUN on u11c04
+12/17 20:39:57Z aigefs_ensstat_2026121600.29285034-JOB COMPLETED NORMALLY
+12/17 20:51:51Z -Starting aigefs_ensstat test on Ursa
+12/17 20:51:52Z aigefs_ensstat_2026121600.29285353-HAS BEGUN on u19c30
+12/17 20:51:52Z aigefs_ensstat_2026121600.29285353-JOB COMPLETED NORMALLY
+12/17 21:05:24Z -Starting aigefs_ensstat test on Ursa
+12/17 21:05:24Z -Starting aigefs_ensstat test on Ursa
+12/17 21:05:24Z aigefs_ensstat_2026121600.29285865-HAS BEGUN on u13c03
+12/17 21:05:25Z aigefs_ensstat_2026121500.29285942-HAS BEGUN on u13c14
+12/17 21:11:23Z -Starting aigefs_ensstat test on Ursa
+12/17 21:11:23Z aigefs_ensstat_2026121500.29286491-HAS BEGUN on u03c03
+12/17 21:12:58Z aigefs_ensstat_2026121500.29286491-JOB COMPLETED NORMALLY
