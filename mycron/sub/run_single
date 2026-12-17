@@ -1,0 +1,31 @@
+set -x
+
+Date=`date +%y%m%d%H`
+CDATE=20$Date
+
+CDATE=`$NDATE -72 ${CDATE} `
+CDATE=2026113000
+
+dir=/lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub     
+
+job=sub_jeagle_ensstat.ecf
+
+export YYMMDD=`echo $CDATE | cut -c1-8`
+
+
+for CYC in 00 06 12 18; do
+
+echo " day " $YYMMDD$cyc
+
+#rm $dir/output/$job.temp
+
+ls $dir/$job
+
+sed -e "s/YYMMDD/$YYMMDD/" \
+    -e "s/CYC/$CYC/" \
+    $dir/$job > $dir/$job.${YYMMDD}${CYC}.temp
+
+cd $dir/output 
+qsub $dir/$job.${YYMMDD}$CYC.temp
+
+done 

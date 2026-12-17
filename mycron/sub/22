@@ -1,0 +1,48 @@
+# check output
+
+Date=`date +%y%m%d%H`
+CDATE=20$Date
+
+CDATE=`$NDATE -96 ${CDATE}`
+CDATE=20261123
+export YYMMDD=`echo $CDATE | cut -c1-8`
+
+dir=/lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub
+rm $dir/sub_jeagle_ensstat.ecf.${YYMMDD}.temp
+
+EMAIL=bo.cui@noaa.gov
+EXPECTED=520 
+
+for CYC in 00 06 12 18; do
+
+  OUTDIR=/lfs/h2/emc/ptmp/bo.cui/com/aigefs/v1.0/aigefs.$YYMMDD/$CYC/ensstat/products/atmos/grib2
+
+  # Check total output file count
+
+  FILECOUNT=$(find "$OUTDIR" -maxdepth 1 -type f | wc -l)
+
+  echo "Expected files: $EXPECTED"
+  echo "Actual files:   $FILECOUNT"
+
+  if [ "$FILECOUNT" -lt "$EXPECTED" ]; then
+
+    SUBJECT="WARNING: eagle ensstat output files incomplete"
+    MESSAGE="eagle ensstat output file check failed.
+
+    Date: $YYMMDD$CYC
+    Expected files: $EXPECTED
+    Actual files: $FILECOUNT
+    Output directory: $OUTDIR
+
+    Please check the job output."
+
+    echo "$MESSAGE" | mail -s "$SUBJECT" "$EMAIL"
+
+  else
+
+    echo "File count check OK: $FILECOUNT files."
+
+  fi
+done
+
+set +x

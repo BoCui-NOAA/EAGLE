@@ -1,0 +1,131 @@
++++ date +%y%m%d%H
+++ Date=26121715
+++ CDATE=2026121715
++++ /apps/ops/prod/nco/core/prod_util.v2.0.13/exec/ndate -96 2026121715
+++ CDATE=2026121315
+++ dir=/lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub
+++ job=sub_jeagle_ensstat.ecf
++++ echo 2026121315
++++ cut -c1-8
+++ export YYMMDD=20261213
+++ YYMMDD=20261213
+++ export CYC=00
+++ CYC=00
+++ for CYC in 00 06 12 18
+++ echo ' day ' 20261213
+ day  20261213
+++ sed -e s/YYMMDD/20261213/ -e s/CYC/00/ /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/sub_jeagle_ensstat.ecf
+++ cd /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/output
+++ qsub /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/sub_jeagle_ensstat.ecf.2026121300.temp
+157904377.dbqs01
+++ for CYC in 00 06 12 18
+++ echo ' day ' 20261213
+ day  20261213
+++ sed -e s/YYMMDD/20261213/ -e s/CYC/06/ /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/sub_jeagle_ensstat.ecf
+++ cd /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/output
+++ qsub /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/sub_jeagle_ensstat.ecf.2026121306.temp
+157904378.dbqs01
+++ for CYC in 00 06 12 18
+++ echo ' day ' 20261213
+ day  20261213
+++ sed -e s/YYMMDD/20261213/ -e s/CYC/12/ /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/sub_jeagle_ensstat.ecf
+++ cd /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/output
+++ qsub /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/sub_jeagle_ensstat.ecf.2026121312.temp
+157904379.dbqs01
+++ for CYC in 00 06 12 18
+++ echo ' day ' 20261213
+ day  20261213
+++ sed -e s/YYMMDD/20261213/ -e s/CYC/18/ /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/sub_jeagle_ensstat.ecf
+++ cd /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/output
+++ qsub /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/sub_jeagle_ensstat.ecf.2026121318.temp
+157904380.dbqs01
++++ date +%y%m%d%H
+++ Date=26121715
+++ CDATE=2026121715
++++ /apps/ops/prod/nco/core/prod_util.v2.0.13/exec/ndate -96 2026121715
+++ CDATE=2026121315
++++ echo 2026121315
++++ cut -c1-8
+++ export YYMMDD=20261213
+++ YYMMDD=20261213
+++ EMAIL=bo.cui@noaa.gov
+++ BASE=/lfs/h2/emc/ptmp/Lichuan.Chen/eagle_ens
+++ CYCLES=("00" "06" "12" "18")
+++ MISSING=()
+++ for CYC in "${CYCLES[@]}"
+++ DIR=/lfs/h2/emc/ptmp/Lichuan.Chen/eagle_ens/aigefs.20261213/00
+++ [[ ! -d /lfs/h2/emc/ptmp/Lichuan.Chen/eagle_ens/aigefs.20261213/00 ]]
+++ for CYC in "${CYCLES[@]}"
+++ DIR=/lfs/h2/emc/ptmp/Lichuan.Chen/eagle_ens/aigefs.20261213/06
+++ [[ ! -d /lfs/h2/emc/ptmp/Lichuan.Chen/eagle_ens/aigefs.20261213/06 ]]
+++ for CYC in "${CYCLES[@]}"
+++ DIR=/lfs/h2/emc/ptmp/Lichuan.Chen/eagle_ens/aigefs.20261213/12
+++ [[ ! -d /lfs/h2/emc/ptmp/Lichuan.Chen/eagle_ens/aigefs.20261213/12 ]]
+++ for CYC in "${CYCLES[@]}"
+++ DIR=/lfs/h2/emc/ptmp/Lichuan.Chen/eagle_ens/aigefs.20261213/18
+++ [[ ! -d /lfs/h2/emc/ptmp/Lichuan.Chen/eagle_ens/aigefs.20261213/18 ]]
+++ [[ 0 -gt 0 ]]
+++ echo 'All AIGEFS directories exist for 20261213'
+All AIGEFS directories exist for 20261213
++++ date +%y%m%d%H
+++ Date=26121715
+++ CDATE=2026121715
++++ /apps/ops/prod/nco/core/prod_util.v2.0.13/exec/ndate -120 2026121715
+++ CDATE=2026121215
++++ echo 2026121215
++++ cut -c1-8
+++ export YYMMDD=20261212
+++ YYMMDD=20261212
+++ EMAIL=bo.cui@noaa.gov
+++ EXPECTED=520
+++ for CYC in 00 06 12 18
+++ OUTDIR=/lfs/h2/emc/ptmp/bo.cui/com/aigefs/v1.0/aigefs.20261212/00/ensstat/products/atmos/grib2
++++ find /lfs/h2/emc/ptmp/bo.cui/com/aigefs/v1.0/aigefs.20261212/00/ensstat/products/atmos/grib2 -maxdepth 1 -type f
++++ wc -l
+++ FILECOUNT=520
+++ echo 'Expected files: 520'
+Expected files: 520
+++ echo 'Actual files:   520'
+Actual files:   520
+++ '[' 520 -lt 520 ']'
+++ echo 'File count check OK: 520 files.'
+File count check OK: 520 files.
+++ for CYC in 00 06 12 18
+++ OUTDIR=/lfs/h2/emc/ptmp/bo.cui/com/aigefs/v1.0/aigefs.20261212/06/ensstat/products/atmos/grib2
++++ find /lfs/h2/emc/ptmp/bo.cui/com/aigefs/v1.0/aigefs.20261212/06/ensstat/products/atmos/grib2 -maxdepth 1 -type f
++++ wc -l
+++ FILECOUNT=520
+++ echo 'Expected files: 520'
+Expected files: 520
+++ echo 'Actual files:   520'
+Actual files:   520
+++ '[' 520 -lt 520 ']'
+++ echo 'File count check OK: 520 files.'
+File count check OK: 520 files.
+++ for CYC in 00 06 12 18
+++ OUTDIR=/lfs/h2/emc/ptmp/bo.cui/com/aigefs/v1.0/aigefs.20261212/12/ensstat/products/atmos/grib2
++++ find /lfs/h2/emc/ptmp/bo.cui/com/aigefs/v1.0/aigefs.20261212/12/ensstat/products/atmos/grib2 -maxdepth 1 -type f
++++ wc -l
+++ FILECOUNT=520
+++ echo 'Expected files: 520'
+Expected files: 520
+++ echo 'Actual files:   520'
+Actual files:   520
+++ '[' 520 -lt 520 ']'
+++ echo 'File count check OK: 520 files.'
+File count check OK: 520 files.
+++ for CYC in 00 06 12 18
+++ OUTDIR=/lfs/h2/emc/ptmp/bo.cui/com/aigefs/v1.0/aigefs.20261212/18/ensstat/products/atmos/grib2
++++ find /lfs/h2/emc/ptmp/bo.cui/com/aigefs/v1.0/aigefs.20261212/18/ensstat/products/atmos/grib2 -maxdepth 1 -type f
++++ wc -l
+++ FILECOUNT=520
+++ echo 'Expected files: 520'
+Expected files: 520
+++ echo 'Actual files:   520'
+Actual files:   520
+++ '[' 520 -lt 520 ']'
+++ echo 'File count check OK: 520 files.'
+File count check OK: 520 files.
+++ rm /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/sub_jeagle_ensstat.ecf.2026121200.temp /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/sub_jeagle_ensstat.ecf.2026121206.temp /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/sub_jeagle_ensstat.ecf.2026121212.temp /lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub/sub_jeagle_ensstat.ecf.2026121218.temp
+++ set +x
+OK: dogwood is currently the dev (backup) machine.

@@ -1,0 +1,55 @@
+#!/bin/bash
+
+
+file_a="pgrb2ap5/gep07.t00z.pgrb2a.0p50.f036"
+file_b="pgrb2bp5/gep07.t00z.pgrb2b.0p50.f036"
+
+# Dump the inventory of both files into temporary text files
+wgrib2 "$file_a" > a_inv.txt 2>/dev/null
+wgrib2 "$file_b" > b_inv.txt 2>/dev/null
+
+# Helper function to check for a variable
+check_var() {
+    local inv_file=$1
+    local search_string=$2
+    
+    # Run grep on the text file
+    result=$(grep -F "$search_string" "$inv_file")
+    
+    if [ -n "$result" ]; then
+        echo "$result"
+    else
+        echo "[ $search_string ] : NOT AVAILABLE"
+    fi
+}
+
+# Run the checks (matching your exact requests)
+check_var a_inv.txt "PRES:surface"
+check_var b_inv.txt "TMP:surface"
+check_var b_inv.txt "DPT:2 m above ground"
+check_var b_inv.txt "UGRD:100 m above ground"
+check_var b_inv.txt "VGRD:100 m above ground"
+check_var a_inv.txt "PWAT:entire atmosphere"
+check_var b_inv.txt "SOILL:0-0.1 m below ground"
+check_var b_inv.txt "SOILL:0.1-0.4 m below ground"
+check_var b_inv.txt "TSOIL:0-0.1 m below ground"
+check_var b_inv.txt "TSOIL:0.1-0.4 m below ground"
+check_var b_inv.txt "ACPCP:surface"
+check_var a_inv.txt "WEASD:surface"
+check_var a_inv.txt "SNOD:surface"
+check_var a_inv.txt "TCDC:entire atmosphere"
+check_var b_inv.txt "TCDC:high cloud layer"
+check_var b_inv.txt "TCDC:middle cloud layer"
+check_var b_inv.txt "TCDC:low cloud layer"
+check_var b_inv.txt "WATR:surface"
+check_var a_inv.txt "DSWRF"
+check_var a_inv.txt "DLWRF"
+check_var b_inv.txt "HPBL"
+check_var b_inv.txt "ICEC"
+check_var a_inv.txt "LHTFL"
+check_var a_inv.txt "SHTFL"
+check_var b_inv.txt "SPFH:2 m above ground"
+check_var a_inv.txt "ICETK"
+
+# Clean up temp files
+rm a_inv.txt b_inv.txt

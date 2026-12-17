@@ -1,0 +1,1640 @@
+ 
+ GRIB MESSAGE  1  starts at 1
+ 
+  SECTION 0:  0 2 913033
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 5000 255 0 0 3 29 30
+  FIELD: HGT      50 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1239615293 3 2 10 0 1 0 0 0 61841 0 4 1 1 13 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=           18598.15625000 AVE=           20225.08007812 MAX=           20838.79492188
+ 
+ GRIB MESSAGE  2  starts at 913034
+ 
+  SECTION 0:  0 2 885776
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 10000 255 0 0 3 29 30
+  FIELD: HGT      100 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1236481896 3 2 10 0 1 0 0 0 62662 0 4 1 1 7 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=           14681.41015625 AVE=           16044.75683594 MAX=           16734.92968750
+ 
+ GRIB MESSAGE  3  starts at 1798810
+ 
+  SECTION 0:  0 2 901761
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 15000 255 0 0 3 29 30
+  FIELD: HGT      150 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1234600789 3 2 9 0 1 0 0 0 61437 0 4 1 1 28 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=           12330.02636719 AVE=           13610.67968750 MAX=           14364.74609375
+ 
+ GRIB MESSAGE  4  starts at 2700571
+ 
+  SECTION 0:  0 2 904199
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 20000 255 0 0 3 29 30
+  FIELD: HGT      200 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1233223860 3 2 10 0 1 0 0 0 63182 0 4 1 1 7 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=           10608.86523438 AVE=           11809.17871094 MAX=           12543.82519531
+ 
+ GRIB MESSAGE  5  starts at 3604770
+ 
+  SECTION 0:  0 2 899003
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 25000 255 0 0 3 29 30
+  FIELD: HGT      250 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1231134238 3 2 10 0 1 0 0 0 63735 0 4 1 1 6 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=            9241.29882812 AVE=           10274.85156250 MAX=           11049.93847656
+ 
+ GRIB MESSAGE  6  starts at 4503773
+ 
+  SECTION 0:  0 2 905337
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 30000 255 0 0 3 29 30
+  FIELD: HGT      300 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1229310497 3 2 10 0 1 0 0 0 62840 0 4 1 1 8 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=            8101.46044922 AVE=            9142.34179688 MAX=            9769.70019531
+ 
+ GRIB MESSAGE  7  starts at 5409110
+ 
+  SECTION 0:  0 2 909505
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 40000 255 0 0 3 29 30
+  FIELD: HGT      400 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1226375141 3 2 10 0 1 0 0 0 61055 0 4 1 1 13 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=            6266.86279297 AVE=            7204.51904297 MAX=            7664.30273438
+ 
+ GRIB MESSAGE  8  starts at 6318615
+ 
+  SECTION 0:  0 2 857359
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 50000 255 0 0 3 29 30
+  FIELD: HGT      500 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1223293383 3 2 9 0 1 0 0 0 62312 0 4 1 1 24 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=            4791.82226562 AVE=            5556.87060547 MAX=            5950.94238281
+ 
+ GRIB MESSAGE  9  starts at 7175974
+ 
+  SECTION 0:  0 2 825558
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 60000 255 0 0 3 29 30
+  FIELD: HGT      600 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1219317508 3 2 9 0 1 0 0 0 62486 0 4 1 1 17 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=            3549.36108398 AVE=            4153.11425781 MAX=            4497.68115234
+ 
+ GRIB MESSAGE  10  starts at 8001532
+ 
+  SECTION 0:  0 2 807332
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 70000 255 0 0 3 29 30
+  FIELD: HGT      700 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1215078410 3 2 10 0 1 0 0 0 62820 0 4 1 1 35 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=            2423.04150391 AVE=            2967.57446289 MAX=            3233.92138672
+ 
+ GRIB MESSAGE  11  starts at 8808864
+ 
+  SECTION 0:  0 2 799310
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 85000 255 0 0 3 29 30
+  FIELD: HGT      850 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1203054691 3 2 11 0 1 0 0 0 63912 0 4 1 1 6 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=             927.52770996 AVE=            1412.38586426 MAX=            1634.88781738
+ 
+ GRIB MESSAGE  12  starts at 9608174
+ 
+  SECTION 0:  0 2 797175
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 92500 255 0 0 3 29 30
+  FIELD: HGT      925 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1187809440 3 2 11 0 1 0 0 0 64941 0 4 1 1 23 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=             261.80313110 AVE=             724.05389404 MAX=            1041.32312012
+ 
+ GRIB MESSAGE  13  starts at 10405349
+ 
+  SECTION 0:  0 2 826257
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = HGT      0 3 5 )  3 5 4 0 138 0 0 1 24 100 0 100000 255 0 0 3 29 30
+  FIELD: HGT      1000 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -955538541 3 2 11 0 1 0 0 0 65822 0 4 1 1 24 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= HGT ) :  MIN=            -357.47573853 AVE=              82.81045532 MAX=             503.24423218
+ 
+ GRIB MESSAGE  14  starts at 11231606
+ 
+  SECTION 0:  0 2 1495037
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 5000 255 0 0 3 29 30
+  FIELD: SPFH     50 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  0 6 12 15 0 1 0 0 0 73194 0 4 1 1 10 5 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=               0.00000000 AVE=               0.00000144 MAX=               0.00000300
+ 
+ GRIB MESSAGE  15  starts at 12726643
+ 
+  SECTION 0:  0 2 1443736
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 10000 255 0 0 3 29 30
+  FIELD: SPFH     100 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1220463809 6 12 14 0 1 0 0 0 66542 0 4 1 1 10 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=               0.00000039 AVE=               0.00000194 MAX=               0.00000403
+ 
+ GRIB MESSAGE  16  starts at 14170379
+ 
+  SECTION 0:  0 2 1768853
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 15000 255 0 0 3 29 30
+  FIELD: SPFH     150 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  0 6 12 17 0 1 0 0 0 65633 0 5 1 1 17 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=               0.00000000 AVE=               0.00000462 MAX=               0.00002391
+ 
+ GRIB MESSAGE  17  starts at 15939232
+ 
+  SECTION 0:  0 2 2047786
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 20000 255 0 0 3 29 30
+  FIELD: SPFH     200 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  0 6 12 19 0 1 0 0 0 64470 0 5 1 1 19 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=               0.00000000 AVE=               0.00001819 MAX=               0.00013987
+ 
+ GRIB MESSAGE  18  starts at 17987018
+ 
+  SECTION 0:  0 2 2292547
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 25000 255 0 0 3 29 30
+  FIELD: SPFH     250 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  0 6 12 21 0 1 0 0 0 65248 0 5 1 1 8 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=               0.00000000 AVE=               0.00005877 MAX=               0.00052382
+ 
+ GRIB MESSAGE  19  starts at 20279565
+ 
+  SECTION 0:  0 2 2464342
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 30000 255 0 0 3 29 30
+  FIELD: SPFH     300 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  0 6 12 22 0 1 0 0 0 65719 0 5 1 1 6 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=               0.00000000 AVE=               0.00013536 MAX=               0.00123335
+ 
+ GRIB MESSAGE  20  starts at 22743907
+ 
+  SECTION 0:  0 2 2686758
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 40000 255 0 0 3 29 30
+  FIELD: SPFH     400 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  0 6 12 24 0 1 0 0 0 66704 0 5 1 1 14 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=               0.00000000 AVE=               0.00042629 MAX=               0.00346589
+ 
+ GRIB MESSAGE  21  starts at 25430665
+ 
+  SECTION 0:  0 2 2839551
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 50000 255 0 0 3 29 30
+  FIELD: SPFH     500 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  0 6 12 25 0 1 0 0 0 67468 0 5 1 1 7 6 2 4
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=              -0.13743895 AVE=               0.00005360 MAX=               0.13743879
+ 
+ GRIB MESSAGE  22  starts at 28270216
+ 
+  SECTION 0:  0 2 2954414
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 60000 255 0 0 3 29 30
+  FIELD: SPFH     600 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  0 6 12 26 0 1 0 0 0 68441 0 5 1 1 13 6 2 4
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=               0.00000000 AVE=               0.00168017 MAX=               0.00893703
+ 
+ GRIB MESSAGE  23  starts at 31224630
+ 
+  SECTION 0:  0 2 3015203
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 70000 255 0 0 3 29 30
+  FIELD: SPFH     700 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  0 6 12 27 0 1 0 0 0 69012 0 5 1 1 6 6 2 4
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=               0.00000000 AVE=               0.00262284 MAX=               0.01228642
+ 
+ GRIB MESSAGE  24  starts at 34239833
+ 
+  SECTION 0:  0 2 3102918
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 85000 255 0 0 3 29 30
+  FIELD: SPFH     850 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  0 6 12 28 0 1 0 0 0 69408 0 5 1 1 23 6 2 4
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=               0.00000000 AVE=               0.00483375 MAX=               0.01974669
+ 
+ GRIB MESSAGE  25  starts at 37342751
+ 
+  SECTION 0:  0 2 3085390
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 92500 255 0 0 3 29 30
+  FIELD: SPFH     925 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  0 6 12 28 0 1 0 0 0 68070 0 5 1 1 28 6 2 4
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=               0.00000000 AVE=               0.00637395 MAX=               0.02325688
+ 
+ GRIB MESSAGE  26  starts at 40428141
+ 
+  SECTION 0:  0 2 3091482
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = SPFH     0 1 0 )  1 0 4 0 138 0 0 1 24 100 0 100000 255 0 0 3 29 30
+  FIELD: SPFH     1000 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  0 6 12 29 0 1 0 0 0 67926 0 5 1 1 8 6 2 4
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= SPFH ) :  MIN=               0.00000000 AVE=               0.00738201 MAX=               0.02736051
+ 
+ GRIB MESSAGE  27  starts at 43519623
+ 
+  SECTION 0:  0 2 778229
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 5000 255 0 0 3 29 30
+  FIELD: TMP      50 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1184135680 0 2 9 0 1 0 0 0 62228 0 4 1 1 8 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             190.05000305 AVE=             211.71412659 MAX=             238.79998779
+ 
+ GRIB MESSAGE  28  starts at 44297852
+ 
+  SECTION 0:  0 2 793643
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 10000 255 0 0 3 29 30
+  FIELD: TMP      100 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1183968768 0 2 9 0 1 0 0 0 61562 0 4 1 1 7 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             186.78999329 AVE=             207.34770203 MAX=             238.33000183
+ 
+ GRIB MESSAGE  29  starts at 45091495
+ 
+  SECTION 0:  0 2 753658
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 15000 255 0 0 3 29 30
+  FIELD: TMP      150 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1184013824 0 2 9 0 1 0 0 0 62948 0 4 1 1 10 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             187.66999817 AVE=             212.29664612 MAX=             236.05999756
+ 
+ GRIB MESSAGE  30  starts at 45845153
+ 
+  SECTION 0:  0 2 751506
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 20000 255 0 0 3 29 30
+  FIELD: TMP      200 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1184359936 0 2 9 0 1 0 0 0 63106 0 4 1 1 22 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             194.42999268 AVE=             217.21864319 MAX=             233.80999756
+ 
+ GRIB MESSAGE  31  starts at 46596659
+ 
+  SECTION 0:  0 2 762542
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 25000 255 0 0 3 29 30
+  FIELD: TMP      250 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1184710656 0 2 9 0 1 0 0 0 62627 0 4 1 1 15 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             201.27999878 AVE=             222.77885437 MAX=             237.45999146
+ 
+ GRIB MESSAGE  32  starts at 47359201
+ 
+  SECTION 0:  0 2 731121
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 30000 255 0 0 3 29 30
+  FIELD: TMP      300 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1185081344 0 2 8 0 1 0 0 0 62049 0 4 1 1 11 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             208.51998901 AVE=             229.03634644 MAX=             247.92999268
+ 
+ GRIB MESSAGE  33  starts at 48090322
+ 
+  SECTION 0:  0 2 739132
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 40000 255 0 0 3 29 30
+  FIELD: TMP      400 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1185661440 0 2 8 0 1 0 0 0 61248 0 4 1 1 8 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             219.84999084 AVE=             242.82751465 MAX=             264.63998413
+ 
+ GRIB MESSAGE  34  starts at 48829454
+ 
+  SECTION 0:  0 2 751664
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 50000 255 0 0 3 29 30
+  FIELD: TMP      500 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1186084352 0 2 9 0 1 0 0 0 61330 0 4 1 1 6 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             228.11000061 AVE=             254.79893494 MAX=             274.76998901
+ 
+ GRIB MESSAGE  35  starts at 49581118
+ 
+  SECTION 0:  0 2 748798
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 60000 255 0 0 3 29 30
+  FIELD: TMP      600 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1185506304 0 2 9 0 1 0 0 0 61769 0 4 1 1 15 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             216.81999207 AVE=             261.86044312 MAX=             288.77999878
+ 
+ GRIB MESSAGE  36  starts at 50329916
+ 
+  SECTION 0:  0 2 766610
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 70000 255 0 0 3 29 30
+  FIELD: TMP      700 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1185824768 0 2 10 0 1 0 0 0 63152 0 4 1 1 21 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             223.03999329 AVE=             268.85348511 MAX=             296.97998047
+ 
+ GRIB MESSAGE  37  starts at 51096526
+ 
+  SECTION 0:  0 2 809691
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 85000 255 0 0 3 29 30
+  FIELD: TMP      850 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1185924608 0 2 10 0 1 0 0 0 65835 0 4 1 1 6 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             224.98999023 AVE=             275.29736328 MAX=             308.03997803
+ 
+ GRIB MESSAGE  38  starts at 51906217
+ 
+  SECTION 0:  0 2 823121
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 92500 255 0 0 3 29 30
+  FIELD: TMP      925 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1186201088 0 2 11 0 1 0 0 0 66303 0 4 1 1 14 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             230.38999939 AVE=             278.53649902 MAX=             314.16000366
+ 
+ GRIB MESSAGE  39  starts at 52729338
+ 
+  SECTION 0:  0 2 832558
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = TMP      0 0 0 )  0 0 4 0 138 0 0 1 24 100 0 100000 255 0 0 3 29 30
+  FIELD: TMP      1000 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  1186225664 0 2 11 0 1 0 0 0 65808 0 4 1 1 20 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= TMP ) :  MIN=             230.86999512 AVE=             282.74850464 MAX=             318.60000610
+ 
+ GRIB MESSAGE  40  starts at 53561896
+ 
+  SECTION 0:  0 2 1827155
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 5000 255 0 0 3 29 30
+  FIELD: UGRD     50 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -931530432 0 4 16 0 1 0 0 0 63886 0 5 1 1 55 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -25.59729958 AVE=               5.30624247 MAX=              76.17689514
+ 
+ GRIB MESSAGE  41  starts at 55389051
+ 
+  SECTION 0:  0 2 1818452
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 10000 255 0 0 3 29 30
+  FIELD: UGRD     100 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -931360704 0 4 17 0 1 0 0 0 65423 0 5 1 1 10 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -25.86249924 AVE=              10.71201992 MAX=              53.31469727
+ 
+ GRIB MESSAGE  42  starts at 57207503
+ 
+  SECTION 0:  0 2 1852826
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 15000 255 0 0 3 29 30
+  FIELD: UGRD     150 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -929195712 0 4 17 0 1 0 0 0 65583 0 5 1 1 23 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -32.27619934 AVE=              12.78718472 MAX=              57.99409866
+ 
+ GRIB MESSAGE  43  starts at 59060329
+ 
+  SECTION 0:  0 2 1870099
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 20000 255 0 0 3 29 30
+  FIELD: UGRD     200 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -926993024 0 4 16 0 1 0 0 0 65695 0 5 1 1 6 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -39.15959930 AVE=              12.88802052 MAX=              69.02209473
+ 
+ GRIB MESSAGE  44  starts at 60930428
+ 
+  SECTION 0:  0 2 1896651
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 25000 255 0 0 3 29 30
+  FIELD: UGRD     250 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -926956960 0 4 17 0 1 0 0 0 66231 0 5 1 1 6 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -39.27230072 AVE=              11.78283405 MAX=              84.35839844
+ 
+ GRIB MESSAGE  45  starts at 62827079
+ 
+  SECTION 0:  0 2 1889606
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 30000 255 0 0 3 29 30
+  FIELD: UGRD     300 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -926474720 0 4 17 0 1 0 0 0 66222 0 5 1 1 6 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -40.77930069 AVE=              10.32076836 MAX=              76.21900177
+ 
+ GRIB MESSAGE  46  starts at 64716685
+ 
+  SECTION 0:  0 2 1853393
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 40000 255 0 0 3 29 30
+  FIELD: UGRD     400 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -929217920 0 4 17 0 1 0 0 0 66466 0 5 1 1 20 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -32.20679855 AVE=               7.69371700 MAX=              67.52379608
+ 
+ GRIB MESSAGE  47  starts at 66570078
+ 
+  SECTION 0:  0 2 1805927
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 50000 255 0 0 3 29 30
+  FIELD: UGRD     500 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -930131328 0 4 17 0 1 0 0 0 66041 0 5 1 1 33 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -29.35239983 AVE=               5.83606911 MAX=              56.95719910
+ 
+ GRIB MESSAGE  48  starts at 68376005
+ 
+  SECTION 0:  0 2 1780423
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 60000 255 0 0 3 29 30
+  FIELD: UGRD     600 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -930139840 0 4 17 0 1 0 0 0 66531 0 5 1 1 15 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -29.32579994 AVE=               4.34976768 MAX=              48.36849976
+ 
+ GRIB MESSAGE  49  starts at 70156428
+ 
+  SECTION 0:  0 2 1770526
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 70000 255 0 0 3 29 30
+  FIELD: UGRD     700 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -928011136 0 4 17 0 1 0 0 0 66964 0 5 1 1 46 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -35.97800064 AVE=               3.09521723 MAX=              40.85729980
+ 
+ GRIB MESSAGE  50  starts at 71926954
+ 
+  SECTION 0:  0 2 1792427
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 85000 255 0 0 3 29 30
+  FIELD: UGRD     850 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -927529664 0 4 17 0 1 0 0 0 68384 0 5 1 1 44 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -37.48259735 AVE=               1.57490969 MAX=              33.76160049
+ 
+ GRIB MESSAGE  51  starts at 73719381
+ 
+  SECTION 0:  0 2 1807529
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 92500 255 0 0 3 29 30
+  FIELD: UGRD     925 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -928021792 0 4 18 0 1 0 0 0 68627 0 5 1 1 11 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -35.94469833 AVE=               0.91938925 MAX=              33.90739822
+ 
+ GRIB MESSAGE  52  starts at 75526910
+ 
+  SECTION 0:  0 2 1784136
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = UGRD     0 2 2 )  2 2 4 0 138 0 0 1 24 100 0 100000 255 0 0 3 29 30
+  FIELD: UGRD     1000 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -931868416 0 4 17 0 1 0 0 0 69802 0 5 1 1 28 6 2 3
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= UGRD ) :  MIN=             -25.06919861 AVE=               0.25574303 MAX=              22.09879875
+ 
+ GRIB MESSAGE  53  starts at 77311046
+ 
+  SECTION 0:  0 2 842904
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 5000 255 0 0 3 29 30
+  FIELD: VGRD     50 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -978573312 0 2 9 0 1 0 0 0 63046 0 4 1 1 15 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -55.09000015 AVE=              -0.09305535 MAX=              26.97999954
+ 
+ GRIB MESSAGE  54  starts at 78153950
+ 
+  SECTION 0:  0 2 860907
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 10000 255 0 0 3 29 30
+  FIELD: VGRD     100 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -983863296 0 2 10 0 1 0 0 0 65285 0 4 1 1 13 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -35.11000061 AVE=              -0.12228226 MAX=              25.20999908
+ 
+ GRIB MESSAGE  55  starts at 79014857
+ 
+  SECTION 0:  0 2 902431
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 15000 255 0 0 3 29 30
+  FIELD: VGRD     150 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -984174592 0 2 10 0 1 0 0 0 65837 0 4 1 1 23 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -34.34999847 AVE=              -0.23218578 MAX=              38.36000061
+ 
+ GRIB MESSAGE  56  starts at 79917288
+ 
+  SECTION 0:  0 2 941944
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 20000 255 0 0 3 29 30
+  FIELD: VGRD     200 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -978862080 0 2 10 0 1 0 0 0 66109 0 4 1 1 11 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -53.68000031 AVE=              -0.36805078 MAX=              57.56999969
+ 
+ GRIB MESSAGE  57  starts at 80859232
+ 
+  SECTION 0:  0 2 969330
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 25000 255 0 0 3 29 30
+  FIELD: VGRD     250 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -978251776 0 2 10 0 1 0 0 0 66827 0 4 1 1 11 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -56.65999985 AVE=              -0.20765693 MAX=              61.85999680
+ 
+ GRIB MESSAGE  58  starts at 81828562
+ 
+  SECTION 0:  0 2 979338
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 30000 255 0 0 3 29 30
+  FIELD: VGRD     300 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -979550208 0 2 11 0 1 0 0 0 67337 0 4 1 1 36 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -50.31999969 AVE=              -0.09691454 MAX=              58.43999863
+ 
+ GRIB MESSAGE  59  starts at 82807900
+ 
+  SECTION 0:  0 2 932056
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 40000 255 0 0 3 29 30
+  FIELD: VGRD     400 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -980785152 0 2 10 0 1 0 0 0 66913 0 4 1 1 37 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -44.29000092 AVE=              -0.04439465 MAX=              48.96999741
+ 
+ GRIB MESSAGE  60  starts at 83739956
+ 
+  SECTION 0:  0 2 892539
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 50000 255 0 0 3 29 30
+  FIELD: VGRD     500 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -982777856 0 2 10 0 1 0 0 0 66998 0 4 1 1 26 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -37.75999832 AVE=               0.00886344 MAX=              40.18000031
+ 
+ GRIB MESSAGE  61  starts at 84632495
+ 
+  SECTION 0:  0 2 863098
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 60000 255 0 0 3 29 30
+  FIELD: VGRD     600 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -984743936 0 2 10 0 1 0 0 0 67420 0 4 1 1 13 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -32.95999908 AVE=               0.00913116 MAX=              32.15999985
+ 
+ GRIB MESSAGE  62  starts at 85495593
+ 
+  SECTION 0:  0 2 847451
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 70000 255 0 0 3 29 30
+  FIELD: VGRD     700 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -985948160 0 2 10 0 1 0 0 0 71548 0 4 1 1 13 5 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -30.01999855 AVE=               0.06941133 MAX=              31.80999947
+ 
+ GRIB MESSAGE  63  starts at 86343044
+ 
+  SECTION 0:  0 2 879260
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 85000 255 0 0 3 29 30
+  FIELD: VGRD     850 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -985509888 0 2 11 0 1 0 0 0 72014 0 4 1 1 32 5 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -31.09000015 AVE=               0.27361202 MAX=              34.86000061
+ 
+ GRIB MESSAGE  64  starts at 87222304
+ 
+  SECTION 0:  0 2 886602
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 92500 255 0 0 3 29 30
+  FIELD: VGRD     925 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -984567808 0 2 11 0 1 0 0 0 68578 0 4 1 1 6 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -33.38999939 AVE=               0.42512980 MAX=              33.72999954
+ 
+ GRIB MESSAGE  65  starts at 88108906
+ 
+  SECTION 0:  0 2 862144
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VGRD     0 2 3 )  2 3 4 0 138 0 0 1 24 100 0 100000 255 0 0 3 29 30
+  FIELD: VGRD     1000 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -987947008 0 2 11 0 1 0 0 0 72806 0 4 1 1 11 5 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VGRD ) :  MIN=             -25.13999939 AVE=               0.47907716 MAX=              22.61999893
+ 
+ GRIB MESSAGE  66  starts at 88971050
+ 
+  SECTION 0:  0 2 153559
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 5000 255 0 0 3 29 30
+  FIELD: VVEL     50 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1045430272 0 2 5 0 1 0 0 0 44137 0 3 1 1 127 7 2 1
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -0.22000000 AVE=               0.00075004 MAX=               0.20999999
+ 
+ GRIB MESSAGE  67  starts at 89124609
+ 
+  SECTION 0:  0 2 271018
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 10000 255 0 0 3 29 30
+  FIELD: VVEL     100 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1035206656 0 2 7 0 1 0 0 0 53219 0 3 1 1 64 6 2 1
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -0.50999999 AVE=               0.00052861 MAX=               0.57999998
+ 
+ GRIB MESSAGE  68  starts at 89395627
+ 
+  SECTION 0:  0 2 327098
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 15000 255 0 0 3 29 30
+  FIELD: VVEL     150 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1011875840 0 2 8 0 1 0 0 0 50312 0 4 1 1 9 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -3.51999998 AVE=               0.00047733 MAX=               1.00000000
+ 
+ GRIB MESSAGE  69  starts at 89722725
+ 
+  SECTION 0:  0 2 348429
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 20000 255 0 0 3 29 30
+  FIELD: VVEL     200 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1006632960 0 2 8 0 1 0 0 0 50747 0 4 1 1 64 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -5.11999989 AVE=               0.00050217 MAX=               2.01999998
+ 
+ GRIB MESSAGE  70  starts at 90071154
+ 
+  SECTION 0:  0 2 371892
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 25000 255 0 0 3 29 30
+  FIELD: VVEL     250 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1005895680 0 2 8 0 1 0 0 0 52789 0 4 1 1 45 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -5.56999969 AVE=               0.00132541 MAX=               2.03999996
+ 
+ GRIB MESSAGE  71  starts at 90443046
+ 
+  SECTION 0:  0 2 401053
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 30000 255 0 0 3 29 30
+  FIELD: VVEL     300 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1005944832 0 2 9 0 1 0 0 0 54897 0 4 1 1 64 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -5.53999996 AVE=               0.00183253 MAX=               2.48000002
+ 
+ GRIB MESSAGE  72  starts at 90844099
+ 
+  SECTION 0:  0 2 438095
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 40000 255 0 0 3 29 30
+  FIELD: VVEL     400 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1001799680 0 2 10 0 1 0 0 0 57839 0 4 1 1 38 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -8.06999969 AVE=               0.00180442 MAX=               4.42999983
+ 
+ GRIB MESSAGE  73  starts at 91282194
+ 
+  SECTION 0:  0 2 452849
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 50000 255 0 0 3 29 30
+  FIELD: VVEL     500 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1001275392 0 2 10 0 1 0 0 0 59161 0 4 1 1 13 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -8.38999939 AVE=               0.00206390 MAX=               5.80999994
+ 
+ GRIB MESSAGE  74  starts at 91735043
+ 
+  SECTION 0:  0 2 461599
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 60000 255 0 0 3 29 30
+  FIELD: VVEL     600 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1002160128 0 2 10 0 1 0 0 0 59507 0 4 1 1 6 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -7.84999990 AVE=               0.00285279 MAX=               6.71999979
+ 
+ GRIB MESSAGE  75  starts at 92196642
+ 
+  SECTION 0:  0 2 480261
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 70000 255 0 0 3 29 30
+  FIELD: VVEL     700 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1002913792 0 2 10 0 1 0 0 0 60691 0 4 1 1 11 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -7.38999987 AVE=               0.00617693 MAX=               6.26999998
+ 
+ GRIB MESSAGE  76  starts at 92676903
+ 
+  SECTION 0:  0 2 525302
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 85000 255 0 0 3 29 30
+  FIELD: VVEL     850 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1002291200 0 2 10 0 1 0 0 0 64486 0 4 1 1 38 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -7.76999998 AVE=               0.01312673 MAX=               7.86999989
+ 
+ GRIB MESSAGE  77  starts at 93202205
+ 
+  SECTION 0:  0 2 532119
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 92500 255 0 0 3 29 30
+  FIELD: VVEL     925 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1005338624 0 2 10 0 1 0 0 0 65239 0 4 1 1 44 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -5.90999985 AVE=               0.02025407 MAX=               5.11999989
+ 
+ GRIB MESSAGE  78  starts at 93734324
+ 
+  SECTION 0:  0 2 419961
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  Contains  0  Local Sections  and  1  data fields.
+ 
+  FIELD  1
+  SECTION 0:  0 2
+  SECTION 1:  7 2 2 1 1 2025 9 29 6 0 0 0 4
+  SECTION 3:  0 1038240 0 0 0
+  GRID TEMPLATE 3. 0 :  6 0 0 0 0 0 0 1440 721 0 -1 90000000 0 48 -90000000 359750000 250000 250000 0
+  NO Optional List Defining Number of Data Points.
+  PRODUCT TEMPLATE 4. 1: ( PARAMETER = VVEL     0 2 8 )  2 8 4 0 138 0 0 1 24 100 0 100000 255 0 0 3 29 30
+  FIELD: VVEL     1000 mb valid  24 hour after 2025092906:00:00
+  NO Optional Vertical Coordinate List.
+  Num. of Data Points =  1038240     NO BIT-MAP 
+  DRS TEMPLATE 5. 3 :  -1011810304 0 2 9 0 1 0 0 0 59860 0 4 1 1 64 6 2 2
+  Data Values:
+  Num. of Data Points =  1038240   Num. of Data Undefined = 0
+( PARM= VVEL ) :  MIN=              -3.53999996 AVE=               0.02454877 MAX=               4.81999969
+  
+  Total Number of Fields Found =  78

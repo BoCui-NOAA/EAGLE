@@ -1,0 +1,23 @@
+
+###
+# eagle ens are saved at /lfs/h2/emc/ptmp/Lichuan.Chen/eagle_ens/aigefs.20261121/00/mem030/model/atmos/grib2
+# orginal ens
+# /lfs/h2/emc/ptmp/Lichuan.Chen/eagle_ens"
+
+###
+
+PDY=20261122
+
+for cyc in 00 06 12 18; do
+
+#COMOUT=/lfs/h2/emc/ptmp/$LOGNAME/com/hgefs/v1.0/hgefs.$PDY/${cyc}/atmos/products/ensstat
+#COMOUT=/lfs/h2/emc/ptmp/$LOGNAME/com/hgefs/v1.0/hgefs.$PDY/${cyc}/ensstat/products/atmos/grib2
+COMOUT=/lfs/h2/emc/ptmp/$LOGNAME/com/aigefs/v1.0/aigefs.$PDY/${cyc}/ensstat/products/atmos/grib2
+
+echo $cyc
+#echo $COMOUT
+#echo "aigefs has 520 files and hgefs has 328 files"
+ls $COMOUT | wc
+echo
+
+done

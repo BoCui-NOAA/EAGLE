@@ -1,0 +1,2 @@
+
+$WGRIB2 hgefs.t00z.sfc.10pt.f006.grib2 -g2clib 0 -grib_out output.grb2

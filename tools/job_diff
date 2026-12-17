@@ -1,0 +1,33 @@
+
+hourlist="000 006 012 018 024 030 036 042 048 054 060 066 072 \
+            078 084 090 096 102 108 114 120 126 132 138 144 150 \
+            156 162 168 174 180 186 192 198 204 210 216 222 228 \
+            234 240"
+
+ensstatlist="avg spr"
+
+outmodel=aigefs
+
+
+#hourlist="000"
+
+PDY=20260330
+cyc=00
+
+COM1=/lfs/h2/emc/ptmp/$LOGNAME/com/${outmodel}/v1.0/${outmodel}.$PDY/${cyc}/ensstat/products/atmos/grib2
+#COM2=/lfs/h1/ops/para/com/${outmodel}/v1.0/${outmodel}.$PDY/${cyc}/ensstat/products/atmos/grib2
+COM2=/lfs/h1/ops/prod/com/${outmodel}/v1.0/${outmodel}.$PDY/${cyc}/ensstat/products/atmos/grib2
+
+for prod in pres sfc; do
+for nfhrs in $hourlist; do
+  for ensstat in $ensstatlist; do
+    file=${outmodel}.t${cyc}z.${prod}.${ensstat}.f$nfhrs.grib2
+    diff $COM1/$file $COM2/$file
+#   file=${outmodel}.t${cyc}z.${prod}.${ensstat}.f$nfhrs.grib2.idx
+#   diff $COM1/$file $COM2/$file
+# ls $COM1/$file
+# ls $COM2/$file
+  done
+done
+done
+

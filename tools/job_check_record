@@ -1,0 +1,69 @@
+
+hourlist="000 006 012 018 024 030 036 042 048 054 060 066 072 \
+            078 084 090 096 102 108 114 120 126 132 138 144 150 \
+            156 162 168 174 180 186 192 198 204 210 216 222 228 \
+            234 240"
+
+#hourlist="000 006"
+
+ensstatlist="avg spr 10pt 50pt 90pt mode"
+
+PDY=20260422
+cyc=00
+
+#PDY=$1      
+#cyc=$2 
+
+#COM1=/lfs/h2/emc/ptmp/$LOGNAME/com/${outmodel}/v1.0/${outmodel}.$PDY/${cyc}/ensstat/products/atmos/grib2
+
+#outmodel=hgefs
+for outmodel in aigefs hgefs; do
+
+echo $outmodel
+
+COM=/lfs/h1/ops/prod/com
+COM=/lfs/h2/emc/ptmp/$LOGNAME/com/
+COM1=$COM/${outmodel}/v1.0/${outmodel}.$PDY/${cyc}/ensstat/products/atmos/grib2
+
+for prod in pres sfc; do
+
+for ensstat in $ensstatlist; do
+  tline=0
+  for nfhrs in $hourlist; do
+    file=${outmodel}.t${cyc}z.${prod}.${ensstat}.f$nfhrs.grib2
+#   echo $prod $nfhrs $ensstat
+#   $WGRIB2 $COM1/$file  | wc
+#   echo
+    line=`$WGRIB2 $COM1/$file | wc -l`
+    tline=`expr $tline + $line`
+  done
+
+echo
+echo " "
+
+if [ "$prod" == "pres" ]; then
+   number=3198
+elif [ "$prod" == "sfc" ]; then
+  if [ "$ensstat" == "avg" ]; then
+    number=204 
+  elif [ "$ensstat" == "spr" ]; then
+    number=204 
+  else
+    number=164 
+  fi
+fi
+
+echo "###### expected total records is $number ######"
+echo "###### total records of $prod $ensstat are $tline ######"
+echo " "
+
+if [ $number == $tline ]; then
+  echo
+else
+  echo "###### WARNING for records of $prod $ensstat ######"
+fi
+
+done
+done
+done
+

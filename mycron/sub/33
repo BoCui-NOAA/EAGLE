@@ -1,0 +1,121 @@
+set -x
+
+Date=`date +%y%m%d%H`
+CDATE=20$Date
+
+CDATE=`$NDATE -72 ${CDATE} `
+dir=/lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub     
+
+job=sub_jeagle_ensstat.ecf
+
+export YYMMDD=`echo $CDATE | cut -c1-8`
+
+export CYC=00                               
+
+for CYC in 00 06 12 18; do
+
+echo " day " $YYMMDD$cyc
+
+sed -e "s/YYMMDD/$YYMMDD/" \
+    -e "s/CYC/$CYC/" \
+    $dir/$job > $dir/$job.${YYMMDD}${CYC}.temp
+
+cd $dir/output 
+qsub $dir/$job.${YYMMDD}$CYC.temp
+
+done 
+
+
+#########################
+# set up email and YYMMDD
+#########################
+
+Date=`date +%y%m%d%H`
+CDATE=20$Date
+
+CDATE=`$NDATE -96 ${CDATE}`
+export YYMMDD=`echo $CDATE | cut -c1-8`
+
+EMAIL=bo.cui@noaa.gov
+EXPECTED=520 
+
+
+####
+# check eagle ens directory
+####
+
+BASE="/lfs/h2/emc/ptmp/Lichuan.Chen/eagle_ens"
+
+CYCLES=("00" "06" "12" "18")
+
+# Missing directories
+MISSING=()
+
+for CYC in "${CYCLES[@]}"; do
+    DIR="${BASE}/aigefs.${YYMMDD}/${CYC}"
+
+    if [[ ! -d "$DIR" ]]; then
+        MISSING+=("$DIR")
+    fi
+done
+
+# Send email if any directory is missing
+
+if [[ ${#MISSING[@]} -gt 0 ]]; then
+    SUBJECT="WARNING: Missing AIGEFS directories for ${YYMMDD}"
+
+    BODY="The following AIGEFS directories are missing:
+
+"
+
+    for DIR in "${MISSING[@]}"; do
+        BODY+="${DIR}\n"
+    done
+
+    echo -e "$BODY" | mail -s "$SUBJECT" "$EMAIL"
+
+    echo "Warning email sent to $EMAIL"
+else
+    echo "All AIGEFS directories exist for ${YYMMDD}"
+fi
+
+
+###
+# check ense mean/spread output
+###
+
+for CYC in 00 06 12 18; do
+
+  OUTDIR=/lfs/h2/emc/ptmp/bo.cui/com/aigefs/v1.0/aigefs.$YYMMDD/$CYC/ensstat/products/atmos/grib2
+
+  # Check total output file count
+
+  FILECOUNT=$(find "$OUTDIR" -maxdepth 1 -type f | wc -l)
+
+  echo "Expected files: $EXPECTED"
+  echo "Actual files:   $FILECOUNT"
+
+  if [ "$FILECOUNT" -lt "$EXPECTED" ]; then
+
+    SUBJECT="WARNING: eagle ensstat output files incomplete"
+    MESSAGE="eagle ensstat output file check failed.
+
+    Date: $YYMMDD$CYC
+    Expected files: $EXPECTED
+    Actual files: $FILECOUNT
+    Output directory: $OUTDIR
+
+    Please check the job output."
+
+    echo "$MESSAGE" | mail -s "$SUBJECT" "$EMAIL"
+
+  else
+
+    echo "File count check OK: $FILECOUNT files."
+
+  fi
+done
+
+rm $dir/output/$job.${YYMMDD}*.temp
+
+set +x

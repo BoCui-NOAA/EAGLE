@@ -1,0 +1,42 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<HTML>
+<HEAD>
+<BODY bgcolor="#ffffff">
+
+<H4> HGEFS GEFS and AIGEFS Comparision ( Mean and Spread )</H4>
+
+<table align="center">
+<table border="12" cellpadding="12" cellspacing="12">
+
+<TR align="center" valign="top" style="font-size:12px;font-weight:600">
+<TH> Date</TH>
+     <TH>HGEFS</TH>
+     <TH>GEFS</TH>
+     <TH>AIGEFS</TH>
+
+<TR align="center" valign="top" style="font-size:12px;font-weight:600"><TH>2025092100</th>
+ <TD><A HREF="hgefs.2025092100/hgefs.html">Yes</a></TD>
+ <TD><A HREF="gefs.2025092100/gefs.html">Yes</a></TD>
+ <TD><A HREF="aigefs.2025092100/aigefs.html">Yes</a></TD>
+ </TR>
+
+<TR align="center" valign="top" style="font-size:12px;font-weight:600"><TH>2025092106</th>
+ <TD><A HREF="hgefs.2025092106/hgefs.html">Yes</a></TD>
+ <TD><A HREF="gefs.2025092106/gefs.html">Yes</a></TD>
+ <TD><A HREF="aigefs.2025092106/aigefs.html">Yes</a></TD>
+ </TR>
+
+<TR align="center" valign="top" style="font-size:12px;font-weight:600"><TH>2025092112</th>
+ <TD><A HREF="hgefs.2025092112/hgefs.html">Yes</a></TD>
+ <TD><A HREF="gefs.2025092112/gefs.html">Yes</a></TD>
+ <TD><A HREF="aigefs.2025092112/aigefs.html">Yes</a></TD>
+ </TR>
+
+<TR align="center" valign="top" style="font-size:12px;font-weight:600"><TH>2025092118</th>
+ <TD><A HREF="hgefs.2025092118/hgefs.html">Yes</a></TD>
+ <TD><A HREF="gefs.2025092118/gefs.html">Yes</a></TD>
+ <TD><A HREF="aigefs.2025092118/aigefs.html">Yes</a></TD>
+ </TR>
+
+
+

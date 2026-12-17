@@ -1,0 +1,21 @@
+
+memberlist_aigefs="001 002 003 004 005 006 007 008 009 010 \
+                   011 012 013 014 015 016 017 018 019 020 \
+                   021 022 023 024 025 026 027 028 029 030"
+
+
+memberlist_aigefs="001"
+prod=sfc 
+nfhrs=078
+cyc=00
+COMIN=/lfs/h1/ops/para/com/aigefs/v1.0/aigefs.20250929/06/model
+
+for mem in $memberlist_aigefs; do
+  file=$COMIN/mem${mem}/aigefs.t${cyc}z.${prod}.f${nfhrs}.grib2
+# gb2scan $file | grep "61   1    0  25   9  15   0  72"
+# gb2scan $file | grep "61   1    0  25   9  15   0   0  78"
+# wgrib2 -V $file | grep -a1 "1000 mb:78 hour fcst:VGRD" | grep "min"
+  degrib2 $file | grep "APCP" | grep "PRODUCT TEMPLATE 4"
+# degrib2 $file > aa
+# degrib2 $file |  grep "SECTION 0"
+done

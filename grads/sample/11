@@ -1,0 +1,9 @@
+awk '
+/^ FIELD: / {
+    parm = $2;
+    field_info = $0;
+    print field_info;
+    param_key = parm;
+}
+' out              
+

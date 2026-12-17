@@ -1,0 +1,15 @@
+
+#PDY=20260421
+PDY=$1          
+
+for cyc in 00 06 12 18; do
+#for cyc in 06 12 18; do
+#for cyc in 00; do
+  export CDATE=$PDY$cyc
+  job_hgefs.sh
+  job_hgefs_prob.sh
+  job_aigefs.sh
+  job_aigefs_prob.sh
+# job_gefs.sh
+  job_gefsbc_prob.sh
+done

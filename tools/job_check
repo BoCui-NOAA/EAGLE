@@ -1,0 +1,90 @@
+
+PDY=20260421
+cyc=00
+
+echo
+echo "HGEFS prod has files 328 files, avg and spr for sfc/pres  41*2*2*2 only "
+echo
+
+for cyc in 00 06 12 18; do
+COMOUT=/lfs/h1/ops/prod/com/hgefs/v1.0/hgefs.$PDY/${cyc}/ensstat/products/atmos/grib2
+echo $COMOUT
+ls $COMOUT | wc
+done
+echo 
+
+echo 
+echo "HGEFS test has files 984 files avg, spr, 10pt 50pt, 90pt and mode 41*2*2*6 "
+echo
+
+number=984
+for cyc in 00 06 12 18; do
+COMOUT=/lfs/h2/emc/ptmp/$LOGNAME/com/hgefs/v1.0/hgefs.$PDY/${cyc}/ensstat/products/atmos/grib2
+echo $COMOUT
+ls $COMOUT | wc
+line=`ls $COMOUT | wc -l`
+if [ $number == $line ]; then
+  echo
+else
+  echo "###### WARNING for output filess of HGEFS ######"
+fi
+done
+
+exit
+echo
+echo
+echo "AIGEFS prod has files 520 files, avg, spr for sfc/pres  65*2*2*2 only "
+echo
+
+for cyc in 00 06 12 18; do
+COMOUT=/lfs/h1/ops/prod/com/aigefs/v1.0/aigefs.$PDY/${cyc}/ensstat/products/atmos/grib2
+echo $COMOUT
+ls $COMOUT | wc
+done
+echo 
+
+echo
+echo "AIGEFS test has files 1560 files avg, spr, 10pt 50pt, 90pt and mode 65*2*2*6 "
+echo
+
+for cyc in 00 06 12 18; do
+COMOUT=/lfs/h2/emc/ptmp/$LOGNAME/com/aigefs/v1.0/aigefs.$PDY/${cyc}/ensstat/products/atmos/grib2
+echo $COMOUT
+ls $COMOUT | wc
+done
+
+
+
+
+
+
+exit
+
+COMOUT=/lfs/h2/emc/ptmp/$LOGNAME/com/aigefs/v1.0/aigefs.$PDY/${cyc}/products/ensstat
+echo $COMOUT
+ls $COMOUT | wc
+
+ grep -i "resources_used.walltime" *.o*
+ grep -i  " error" *.o* > tmp
+ grep -i  " error" tmp |  grep -v "Error_Path\|ROUTINE"
+ rm tmp
+#grep -i  " error" *.o*    | grep -v "Error_Path"
+ grep -i "missing" *.o*
+ grep -i "stop " *.o*
+ grep -i "exit status"  *.o*
+ grep -i -n "No such file" *.o*
+ grep -i "not found" *.o*
+ grep -i "No such file" *.o* | grep -v "bias" | grep -v "input"
+ rm tmp
+exit
+ grep -i -n "No such file" *.o* > tmp
+#grep -i "No such file" tmp | grep -v "bin"
+ grep -i "No such file" tmp | grep -v "bin\|fort"
+ grep -i "No such file" *.o* | grep -i "OUTPUT"
+ rm tmp
+ grep -i "not found" *.o* > tmp
+ grep -i "not found" tmp | grep -v "bin\|XIDs\|param\|ecflow_client"
+
+exit
+grep "WARNING: pgm variable not defined" *.o*
+grep "$LOGNAME/naefs.v7.0.0" *.o* | grep -v "workflow" | grep -v "PBS_O_WORKDIR"

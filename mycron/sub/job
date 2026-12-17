@@ -1,0 +1,81 @@
+
+
+#!/bin/bash
+
+set -x
+
+Date=`date +%y%m%d%H`
+CDATE=20$Date
+
+CDATE=`$NDATE -72 ${CDATE}`
+
+dir=/lfs/h2/emc/vpppg/noscrub/bo.cui/eagle.v1.0.0/mycron/sub
+
+job=sub_jeagle_ensstat.ecf
+
+export YYMMDD=`echo $CDATE | cut -c1-8`
+
+export CYC=00
+
+OUTDIR=/lfs/h2/emc/ptmp/bo.cui/com/aigefs/v1.0/aigefs.20261123/00/ensstat/products/atmos/grib2
+
+EMAIL=hhh@gmail.com
+EXPECTED=520
+
+# Store submitted PBS job IDs
+JOBIDS=""
+
+for CYC in 00 06 12 18; do
+
+    echo "day $YYMMDD$CYC"
+
+    ls $dir/$job
+
+    sed -e "s/YYMMDD/$YYMMDD/" \
+        -e "s/CYC/$CYC/" \
+        $dir/$job > $dir/$job.${YYMMDD}${CYC}.temp
+
+    cd $dir/output
+
+    JOBID=$(qsub $dir/$job.${YYMMDD}${CYC}.temp)
+
+    JOBIDS="$JOBIDS $JOBID"
+
+done
+
+# Wait until all four jobs finish
+for JOBID in $JOBIDS; do
+    while qstat $JOBID >/dev/null 2>&1; do
+        echo "Waiting for job $JOBID to finish..."
+        sleep 60
+    done
+done
+
+# Check total output file count
+FILECOUNT=$(find "$OUTDIR" -maxdepth 1 -type f | wc -l)
+
+echo "Expected files: $EXPECTED"
+echo "Actual files:   $FILECOUNT"
+
+if [ "$FILECOUNT" -lt "$EXPECTED" ]; then
+
+    SUBJECT="WARNING: AIGeFS ensstat output files incomplete"
+    MESSAGE="AIGeFS ensstat output file check failed.
+
+Date: $YYMMDD
+Expected files: $EXPECTED
+Actual files: $FILECOUNT
+Output directory: $OUTDIR
+
+Please check the job output."
+
+    echo "$MESSAGE" | mail -s "$SUBJECT" "$EMAIL"
+
+else
+
+    echo "File count check OK: $FILECOUNT files."
+
+fi
+
+set +x
+

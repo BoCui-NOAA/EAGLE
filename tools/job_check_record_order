@@ -1,0 +1,42 @@
+hourlist="000 006 012 018 024 030 036 042 048 054 060 066 072 \
+            078 084 090 096 102 108 114 120 126 132 138 144 150 \
+            156 162 168 174 180 186 192 198 204 210 216 222 228 \
+            234 240"
+
+hourlist="006"
+
+ensstatlist="avg spr"
+
+PDY=20261119
+cyc=00
+
+#PDY=$1      
+#cyc=$2 
+
+COM_prod=/lfs/h1/ops/prod/com
+COM_para=/lfs/h2/emc/ptmp/$LOGNAME/com/
+
+rm out.para_* out.para_* diff_*
+
+for outmodel in hgefs; do
+
+echo $outmodel
+
+COMIN_para=$COM_para/${outmodel}/v1.0/${outmodel}.$PDY/${cyc}/ensstat/products/atmos/grib2
+COMIN_prod=$COM_prod/${outmodel}/v1.0/${outmodel}.$PDY/${cyc}/ensstat/products/atmos/grib2
+
+for prod in pres sfc; do
+
+for ensstat in $ensstatlist; do
+  for nfhrs in $hourlist; do
+    file=${outmodel}.t${cyc}z.${prod}.${ensstat}.f$nfhrs.grib2
+    echo $prod $nfhrs $ensstat
+    gb2scan $COMIN_para/$file >out.para_$file  
+    gb2scan $COMIN_prod/$file >out.prod_$file  
+    echo
+    diff out.para_$file out.prod_$file > diff_$file
+  done
+
+done
+done
+done

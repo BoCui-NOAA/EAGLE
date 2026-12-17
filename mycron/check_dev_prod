@@ -1,0 +1,49 @@
+#!/bin/bash
+set -euo pipefail
+
+EMAIL="bo.cui@noaa.gov"
+PROD_FILE="/lfs/h1/ops/prod/config/prodmachinefile"
+
+# Get current cluster name (e.g., "dogwood" or "cactus")
+if [[ -r /etc/cluster_name ]]; then
+    CURRENT_MACHINE=$(tr '[:upper:]' '[:lower:]' < /etc/cluster_name | tr -d '[:space:]')
+else
+    # Fallback using hostname prefix (d* = dogwood, c* = cactus)
+    HOST=$(hostname -s)
+    case "${HOST:0:1}" in
+        d) CURRENT_MACHINE="dogwood" ;;
+        c) CURRENT_MACHINE="cactus" ;;
+        *) CURRENT_MACHINE="unknown ($HOST)" ;;
+    esac
+fi
+
+# Verify prodmachinefile is readable
+if [[ ! -r "$PROD_FILE" ]]; then
+    echo "Unable to read $PROD_FILE on $CURRENT_MACHINE ($(hostname)) at $(date)." \
+        | mailx -s "WCOSS2 Alert: Cannot verify dev machine on $CURRENT_MACHINE" "$EMAIL"
+    exit 1
+fi
+
+# Extract the current dev (backup) machine from prodmachinefile
+DEV_MACHINE=$(awk -F: '$1 == "backup" {print tolower($2)}' "$PROD_FILE" | tr -d '[:space:]')
+
+# Check if current machine is dev; if not, send an email
+if [[ "$CURRENT_MACHINE" != "$DEV_MACHINE" ]]; then
+    SUBJECT="WCOSS2 Alert: $(hostname) ($CURRENT_MACHINE) is NOT the dev machine"
+    BODY=$(cat <<EOF
+Alert from $(hostname) at $(date):
+
+Current machine: $CURRENT_MACHINE
+Current dev (backup) machine: ${DEV_MACHINE:-unknown}
+
+This machine is currently NOT the WCOSS2 dev machine.
+EOF
+)
+    echo "$BODY" | mailx -s "$SUBJECT" "$EMAIL"
+    exit 1
+fi
+
+
+if [[ "$CURRENT_MACHINE" = "$DEV_MACHINE" ]]; then
+  echo "OK: $CURRENT_MACHINE is currently the dev (backup) machine."
+fi

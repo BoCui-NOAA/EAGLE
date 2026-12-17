@@ -1,0 +1,69 @@
+memberlist_aigefs="000 001 002 003 004 005 006 007 008 009 010 \
+                   011 012 013 014 015 016 017 018 019 020 \
+                    021 022 023 024 025 026 027 028 029 030"
+
+hourlist="000 006 012 018 024 030 036 042 048 054 060 066 072 \
+          078 084 090 096 102 108 114 120 126 132 138 144 150 \
+          156 162 168 174 180 186 192 198 204 210 216 222 228 \
+          234 240 246 252 258 264 270 276 282 288 294 300 306 \
+          312 318 324 330 336 342 348 354 360 366 372 378 384"
+
+hourlist="024" 
+#memberlist_aigefs="029 030"
+
+PDY=20250929
+cyc=00
+
+COMIN_AIGEFS=/lfs/h1/ops/para/com/aigefs/v1.0/aigefs.$PDY/$cyc
+
+for prod in pres; do
+  for nfhrs in $hourlist; do
+    for mem in $memberlist_aigefs; do
+      rm avg.ctl
+      file=aigefs.t${cyc}z.${prod}.f${nfhrs}.grib2
+      infile=$COMIN_AIGEFS/mem${mem}/model/atmos/grib2/$file                                             
+      cp $infile m${mem}_$file                                            
+#     /u/$LOGNAME/xbin/g2ctl  -verf m${mem}_$file              > m${mem}.024.ctl
+#     /u/$LOGNAME/xbin/gribmap -i m${mem}.024.ctl
+      /u/$LOGNAME/xbin/g2ctl  -verf m${mem}_$file   > avg.ctl               
+      /u/$LOGNAME/xbin/gribmap -i avg.ctl                 
+       grads -bcl "spfh.gs"
+
+       mv spfh.png     m${mem}_spfh.png
+
+    done
+  done
+done
+
+dir_main=/home/people/emc/www/htdocs/gmb/wx20cb/hgefs
+dir_new=sample.$PDY$cyc
+
+ssh -l bocui emcrzdm "mkdir ${dir_main}/${dir_new}"
+ssh -l bocui emcrzdm "cp ${dir_main}/al* ${dir_main}/${dir_new}"
+ssh -l bocui emcrzdm "cp ${dir_main}/in* ${dir_main}/${dir_new}"
+ssh -l bocui emcrzdm "cp ${dir_main}/aigefs.html ${dir_main}/${dir_new}"
+ssh -l bocui emcrzdm "echo $dir_new > ${dir_main}/dir_new.txt"
+ssh -l bocui emcrzdm "cat ${dir_main}/dir_new.txt >> ${dir_main}/allow.cfg"
+scp *.png      bocui@emcrzdm:${dir_main}/$dir_new
+
+
+exit
+
+
+cp /lfs/h1/ops/para/com/aigefs/v1.0/aigefs.20250929/06/mem003/model/atmos/grib2/aigefs.*.pres.f024.grib2 .
+cp /lfs/h1/ops/para/com/aigefs/v1.0/aigefs.20250929/06/mem003/model/atmos/grib2/aigefs.*.pres.f120.grib2 .
+
+/u/$LOGNAME/xbin/g2ctl  -verf aigefs.t06z.pres.f024.grib2 > m003.024.ctl
+/u/$LOGNAME/xbin/gribmap -i m003.024.ctl
+
+
+exit
+cp /lfs/h1/ops/para/com/aigefs/v1.0/aigefs.20250929/06/ensstat/products/atmos/grib2/*avg*024* .
+cp /lfs/h1/ops/para/com/aigefs/v1.0/aigefs.20250929/06/ensstat/products/atmos/grib2/*avg*120* .
+
+
+/u/$LOGNAME/xbin/g2ctl  -verf aigefs.t06z.pres.avg.f024.grib2 > 024.ctl
+ /u/$LOGNAME/xbin/gribmap -i 024.ctl 
+
+/u/$LOGNAME/xbin/g2ctl  -verf aigefs.t06z.pres.avg.f120.grib2 > 120.ctl
+ /u/$LOGNAME/xbin/gribmap -i 120.ctl 

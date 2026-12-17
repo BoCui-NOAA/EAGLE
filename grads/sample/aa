@@ -1,0 +1,546 @@
+1:0:vt=2025093006:50 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=20331.7:min=18598.2:max=20838.8
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+2:913033:vt=2025093006:100 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=16089.9:min=14681.4:max=16734.9
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+3:1798809:vt=2025093006:150 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=13604.5:min=12330:max=14364.7
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+4:2700570:vt=2025093006:200 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=11796.4:min=10608.9:max=12543.8
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+5:3604769:vt=2025093006:250 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=10360.6:min=9241.3:max=11049.9
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+6:4503772:vt=2025093006:300 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=9155.14:min=8101.46:max=9769.7
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+7:5409109:vt=2025093006:400 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=7165.04:min=6266.86:max=7664.3
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+8:6318614:vt=2025093006:500 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=5539.49:min=4791.82:max=5950.94
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+9:7175973:vt=2025093006:600 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=4159.96:min=3549.36:max=4497.68
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+10:8001531:vt=2025093006:700 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=2960.97:min=2423.04:max=3233.92
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+11:8808863:vt=2025093006:850 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=1411.36:min=927.528:max=1634.89
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+12:9608173:vt=2025093006:925 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=723.684:min=261.803:max=1041.32
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+13:10405348:vt=2025093006:1000 mb:24 hour fcst:HGT Geopotential Height [gpm]:ENS=+29
+    ndata=1038240:undef=0:mean=82.809:min=-357.476:max=503.244
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+14:11231605:vt=2025093006:50 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=1.44408e-06:min=0:max=2.99578e-06
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+15:12726642:vt=2025093006:100 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=1.94413e-06:min=3.90758e-07:max=4.02615e-06
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+16:14170378:vt=2025093006:150 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=4.61487e-06:min=0:max=2.39103e-05
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+17:15939231:vt=2025093006:200 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=1.81843e-05:min=0:max=0.000139868
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+18:17987017:vt=2025093006:250 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=5.8779e-05:min=0:max=0.000523821
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+19:20279564:vt=2025093006:300 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00013547:min=0:max=0.00123335
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+20:22743906:vt=2025093006:400 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=0.000426238:min=0:max=0.00346589
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+21:25430664:vt=2025093006:500 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=5.36036e-05:min=-0.137439:max=0.137439
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+22:28270215:vt=2025093006:600 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00168013:min=0:max=0.00893703
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+23:31224629:vt=2025093006:700 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00262374:min=0:max=0.0122864
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+24:34239832:vt=2025093006:850 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00483436:min=0:max=0.0197467
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+25:37342750:vt=2025093006:925 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00637296:min=0:max=0.0232569
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+26:40428140:vt=2025093006:1000 mb:24 hour fcst:SPFH Specific Humidity [kg/kg]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00738009:min=0:max=0.0273605
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+27:43519622:vt=2025093006:50 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=212.146:min=190.05:max=238.8
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+28:44297851:vt=2025093006:100 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=207.687:min=186.79:max=238.33
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+29:45091494:vt=2025093006:150 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=212.192:min=187.67:max=236.06
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+30:45845152:vt=2025093006:200 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=217.258:min=194.43:max=233.81
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+31:46596658:vt=2025093006:250 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=222.753:min=201.28:max=237.46
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+32:47359200:vt=2025093006:300 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=229.438:min=208.52:max=247.93
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+33:48090321:vt=2025093006:400 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=243.352:min=219.85:max=264.64
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+34:48829453:vt=2025093006:500 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=254.166:min=228.11:max=274.77
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+35:49581117:vt=2025093006:600 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=262.31:min=216.82:max=288.78
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+36:50329915:vt=2025093006:700 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=268.446:min=223.04:max=296.98
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+37:51096525:vt=2025093006:850 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=275.521:min=224.99:max=308.04
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+38:51906216:vt=2025093006:925 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=278.422:min=230.39:max=314.16
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+39:52729337:vt=2025093006:1000 mb:24 hour fcst:TMP Temperature [K]:ENS=+29
+    ndata=1038240:undef=0:mean=282.298:min=230.87:max=318.6
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+40:53561895:vt=2025093006:50 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=5.30623:min=-25.5973:max=76.1769
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+41:55389050:vt=2025093006:100 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=10.7118:min=-25.8625:max=53.3147
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+42:57207502:vt=2025093006:150 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=12.7874:min=-32.2762:max=57.9941
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+43:59060328:vt=2025093006:200 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=12.8884:min=-39.1596:max=69.0221
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+44:60930427:vt=2025093006:250 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=11.7825:min=-39.2723:max=84.3584
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+45:62827078:vt=2025093006:300 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=10.321:min=-40.7793:max=76.219
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+46:64716684:vt=2025093006:400 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=7.69359:min=-32.2068:max=67.5238
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+47:66570077:vt=2025093006:500 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=5.83594:min=-29.3524:max=56.9572
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+48:68376004:vt=2025093006:600 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=4.34974:min=-29.3258:max=48.3685
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+49:70156427:vt=2025093006:700 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=3.09522:min=-35.978:max=40.8573
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+50:71926953:vt=2025093006:850 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=1.57495:min=-37.4826:max=33.7616
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+51:73719380:vt=2025093006:925 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.919356:min=-35.9447:max=33.9074
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+52:75526909:vt=2025093006:1000 mb:24 hour fcst:UGRD U-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.255746:min=-25.0692:max=22.0988
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+53:77311045:vt=2025093006:50 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=-0.0930533:min=-55.09:max=26.98
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+54:78153949:vt=2025093006:100 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=-0.122282:min=-35.11:max=25.21
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+55:79014856:vt=2025093006:150 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=-0.232189:min=-34.35:max=38.36
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+56:79917287:vt=2025093006:200 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=-0.368052:min=-53.68:max=57.57
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+57:80859231:vt=2025093006:250 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=-0.207653:min=-56.66:max=61.86
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+58:81828561:vt=2025093006:300 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=-0.0969149:min=-50.32:max=58.44
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+59:82807899:vt=2025093006:400 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=-0.0443941:min=-44.29:max=48.97
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+60:83739955:vt=2025093006:500 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00886365:min=-37.76:max=40.18
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+61:84632494:vt=2025093006:600 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00913105:min=-32.96:max=32.16
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+62:85495592:vt=2025093006:700 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.0694116:min=-30.02:max=31.81
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+63:86343043:vt=2025093006:850 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.273616:min=-31.09:max=34.86
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+64:87222303:vt=2025093006:925 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.425128:min=-33.39:max=33.73
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+65:88108905:vt=2025093006:1000 mb:24 hour fcst:VGRD V-Component of Wind [m/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.479065:min=-25.14:max=22.62
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+66:88971049:vt=2025093006:50 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.000749586:min=-0.22:max=0.21
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+67:89124608:vt=2025093006:100 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.000528635:min=-0.51:max=0.58
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+68:89395626:vt=2025093006:150 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.000477366:min=-3.52:max=1
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+69:89722724:vt=2025093006:200 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.000502071:min=-5.12:max=2.02
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+70:90071153:vt=2025093006:250 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00132545:min=-5.57:max=2.04
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+71:90443045:vt=2025093006:300 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.0018325:min=-5.54:max=2.48
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+72:90844098:vt=2025093006:400 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00180346:min=-8.07:max=4.43
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+73:91282193:vt=2025093006:500 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00206269:min=-8.39:max=5.81
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+74:91735042:vt=2025093006:600 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00285074:min=-7.85:max=6.72
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+75:92196641:vt=2025093006:700 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.00617697:min=-7.39:max=6.27
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+76:92676902:vt=2025093006:850 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.0131264:min=-7.77:max=7.87
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+77:93202204:vt=2025093006:925 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.0202501:min=-5.91:max=5.12
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
+78:93734323:vt=2025093006:1000 mb:24 hour fcst:VVEL Vertical Velocity (Pressure) [Pa/s]:ENS=+29
+    ndata=1038240:undef=0:mean=0.0245591:min=-3.54:max=4.82
+    grid_template=0:winds(N/S):
+	lat-lon grid:(1440 x 721) units 1e-06 input WE:NS output WE:SN res 48
+	lat 90.000000 to -90.000000 by 0.250000
+	lon 0.000000 to 359.750000 by 0.250000 #points=1038240
+
