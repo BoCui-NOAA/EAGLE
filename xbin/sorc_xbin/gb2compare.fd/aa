@@ -1,0 +1,395 @@
+ REC  PD5 PD6 PD7             YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+   1   7 100   10                13   2  27   0 120   0   0   3  17   1   65160   31451.02   29057.62
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+   1   3   5 100   0    1000   2013  2 27  0120   3  17   65160   31451.70   29057.38   29633.54
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+   2  11 100   10  13   2  27   0 120   0   0   3  17   1   65160     246.70     194.40
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+   2   0   0 100   0    1000   2013  2 27  0120   3  17   65160     246.70     194.40     196.80
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+   3  52 100   10  13   2  27   0 120   0   0   3  17   1   65160       8.90       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+   3   1   1 100   0    1000   2013  2 27  0120   3  17   65160       8.90       0.00       6.30
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+   4  33 100   10  13   2  27   0 120   0   0   3  17   1   65160      52.66     -34.57
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+   4   2   2 100   0    1000   2013  2 27  0120   3  17   65160      52.84     -34.71       7.84
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+   5  34 100   10  13   2  27   0 120   0   0   3  17   1   65160      24.71     -22.67
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+   5   2   3 100   0    1000   2013  2 27  0120   3  17   65160      24.71     -22.67     -17.43
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+   6   7 100   50  13   2  27   0 120   0   0   3  17   1   65160   20809.63   19450.51
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+   6   3   5 100   0    5000   2013  2 27  0120   3  17   65160   20811.27   19450.31   20035.11
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+   7  11 100   50  13   2  27   0 120   0   0   3  17   1   65160     230.80     195.90
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+   7   0   0 100   0    5000   2013  2 27  0120   3  17   65160     230.80     195.90     211.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+   8  52 100   50  13   2  27   0 120   0   0   3  17   1   65160      38.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+   8   1   1 100   0    5000   2013  2 27  0120   3  17   65160      40.00       0.00       2.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+   9  33 100   50  13   2  27   0 120   0   0   3  17   1   65160      42.72     -32.62
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+   9   2   2 100   0    5000   2013  2 27  0120   3  17   65160      42.72     -33.42      11.68
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  10  34 100   50  13   2  27   0 120   0   0   3  17   1   65160      23.28     -19.55
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  10   2   3 100   0    5000   2013  2 27  0120   3  17   65160      23.28     -19.60      -0.25
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  11   7 100  100  13   2  27   0 120   0   0   3  17   1   65160   16742.41   15125.33
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  11   3   5 100   0   10000   2013  2 27  0120   3  17   65160   16743.09   15125.33   15659.45
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  12  11 100  100  13   2  27   0 120   0   0   3  17   1   65160     230.80     186.30
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  12   0   0 100   0   10000   2013  2 27  0120   3  17   65160     230.80     186.30     218.60
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  13  52 100  100  13   2  27   0 120   0   0   3  17   1   65160     100.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  13   1   1 100   0   10000   2013  2 27  0120   3  17   65160     100.00       0.00       3.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  14  33 100  100  13   2  27   0 120   0   0   3  17   1   65160      63.04     -35.82
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  14   2   2 100   0   10000   2013  2 27  0120   3  17   65160      63.04     -35.82      11.87
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  15  34 100  100  13   2  27   0 120   0   0   3  17   1   65160      25.37     -27.94
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  15   2   3 100   0   10000   2013  2 27  0120   3  17   65160      25.37     -27.94      -1.69
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  16   7 100  200  13   2  27   0 120   0   0   3  17   1   65160   12544.92   10652.76
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  16   3   5 100   0   20000   2013  2 27  0120   3  17   65160   12544.92   10652.76   11179.16
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  17  11 100  200  13   2  27   0 120   0   0   3  17   1   65160     235.50     204.30
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  17   0   0 100   0   20000   2013  2 27  0120   3  17   65160     235.50     204.20     222.30
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  18  52 100  200  13   2  27   0 120   0   0   3  17   1   65160     100.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  18   1   1 100   0   20000   2013  2 27  0120   3  17   65160     100.00       0.00       6.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  19  33 100  200  13   2  27   0 120   0   0   3  17   1   65160      92.50     -25.60
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  19   2   2 100   0   20000   2013  2 27  0120   3  17   65160      92.50     -26.30      15.90
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  20  34 100  200  13   2  27   0 120   0   0   3  17   1   65160      57.90     -57.50
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  20   2   3 100   0   20000   2013  2 27  0120   3  17   65160      58.80     -57.50      -4.20
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  21   7 100  250  13   2  27   0 120   0   0   3  17   1   65160   11054.28    9211.88
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  21   3   5 100   0   25000   2013  2 27  0120   3  17   65160   11054.28    9211.88    9725.36
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  22  11 100  250  13   2  27   0 120   0   0   3  17   1   65160     237.20     207.10
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  22   0   0 100   0   25000   2013  2 27  0120   3  17   65160     237.30     207.10     222.50
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  23  52 100  250  13   2  27   0 120   0   0   3  17   1   65160     100.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  23   1   1 100   0   25000   2013  2 27  0120   3  17   65160     100.00       0.00      12.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  24  33 100  250  13   2  27   0 120   0   0   3  17   1   65160      90.30     -29.60
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  24   2   2 100   0   25000   2013  2 27  0120   3  17   65160      91.10     -29.90      12.50
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  25  34 100  250  13   2  27   0 120   0   0   3  17   1   65160      66.50     -68.30
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  25   2   3 100   0   25000   2013  2 27  0120   3  17   65160      66.60     -68.30      -1.50
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  26   7 100  500  13   2  27   0 120   0   0   3  17   1   65160    5942.96    4749.30
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  26   3   5 100   0   50000   2013  2 27  0120   3  17   65160    5943.36    4749.30    5143.80
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  27  11 100  500  13   2  27   0 120   0   0   3  17   1   65160     272.30     222.20
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  27   0   0 100   0   50000   2013  2 27  0120   3  17   65160     272.40     222.20     232.80
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  28  52 100  500  13   2  27   0 120   0   0   3  17   1   65160     100.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  28   1   1 100   0   50000   2013  2 27  0120   3  17   65160     100.00       0.00      25.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  29  33 100  500  13   2  27   0 120   0   0   3  17   1   65160      62.72     -32.23
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  29   2   2 100   0   50000   2013  2 27  0120   3  17   65160      62.78     -33.75       7.59
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  30  34 100  500  13   2  27   0 120   0   0   3  17   1   65160      45.72     -45.01
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  30   2   3 100   0   50000   2013  2 27  0120   3  17   65160      48.54     -46.05      -7.09
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  31   7 100  700  13   2  27   0 120   0   0   3  17   1   65160    3222.07    2333.33
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  31   3   5 100   0   70000   2013  2 27  0120   3  17   65160    3223.40    2312.12    2819.48
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  32  11 100  700  13   2  27   0 120   0   0   3  17   1   65160     293.90     226.30
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  32   0   0 100   0   70000   2013  2 27  0120   3  17   65160     293.90     226.30     239.70
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  33  52 100  700  13   2  27   0 120   0   0   3  17   1   65160     100.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  33   1   1 100   0   70000   2013  2 27  0120   3  17   65160     100.00       0.00      75.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  34  33 100  700  13   2  27   0 120   0   0   3  17   1   65160      34.36     -25.08
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  34   2   2 100   0   70000   2013  2 27  0120   3  17   65160      36.48     -26.50       0.89
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  35  34 100  700  13   2  27   0 120   0   0   3  17   1   65160      33.88     -28.93
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  35   2   3 100   0   70000   2013  2 27  0120   3  17   65160      33.88     -28.93      -2.42
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  36   7 100  850  13   2  27   0 120   0   0   3  17   1   65160    1677.68     806.32
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  36   3   5 100   0   85000   2013  2 27  0120   3  17   65160    1679.61     806.32    1460.09
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  37  11 100  850  13   2  27   0 120   0   0   3  17   1   65160     304.10     231.20
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  37   0   0 100   0   85000   2013  2 27  0120   3  17   65160     304.70     231.00     241.60
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  38  52 100  850  13   2  27   0 120   0   0   3  17   1   65160     100.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  38   1   1 100   0   85000   2013  2 27  0120   3  17   65160     100.00       0.00      78.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  39  39 100  850  13   2  27   0 120   0   0   3  17   1   65160       2.12      -2.15
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  39   2   8 100   0   85000   2013  2 27  0120   3  17   65160       2.12      -2.15       0.44
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  40  33 100  850  13   2  27   0 120   0   0   3  17   1   65160      35.68     -32.97
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  40   2   2 100   0   85000   2013  2 27  0120   3  17   65160      35.68     -33.46      -0.20
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  41  34 100  850  13   2  27   0 120   0   0   3  17   1   65160      41.28     -33.31
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  41   2   3 100   0   85000   2013  2 27  0120   3  17   65160      41.29     -33.31      -4.90
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  42   7 100  925  13   2  27   0 120   0   0   3  17   1   65160     995.92     132.40
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  42   3   5 100   0   92500   2013  2 27  0120   3  17   65160     995.92     132.40     857.09
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  43  11 100  925  13   2  27   0 120   0   0   3  17   1   65160     310.00     234.20
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  43   0   0 100   0   92500   2013  2 27  0120   3  17   65160     310.00     234.20     245.50
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  44  52 100  925  13   2  27   0 120   0   0   3  17   1   65160     100.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  44   1   1 100   0   92500   2013  2 27  0120   3  17   65160     100.00       0.00      78.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  45  33 100  925  13   2  27   0 120   0   0   3  17   1   65160      33.97     -31.42
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  45   2   2 100   0   92500   2013  2 27  0120   3  17   65160      34.61     -31.42      -0.20
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  46  34 100  925  13   2  27   0 120   0   0   3  17   1   65160      41.73     -33.67
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  46   2   3 100   0   92500   2013  2 27  0120   3  17   65160      41.73     -33.67      -4.90
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  47   7 100 1000  13   2  27   0 120   0   0   3  17   1   65160     433.83    -468.78
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  47   3   5 100   0  100000   2013  2 27  0120   3  17   65160     438.14    -495.67     292.30
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  48  11 100 1000  13   2  27   0 120   0   0   3  17   1   65160     313.10     235.20
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  48   0   0 100   0  100000   2013  2 27  0120   3  17   65160     313.60     235.10     249.20
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  49  52 100 1000  13   2  27   0 120   0   0   3  17   1   65160     100.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  49   1   1 100   0  100000   2013  2 27  0120   3  17   65160     100.00       0.00      78.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  50  33 100 1000  13   2  27   0 120   0   0   3  17   1   65160      29.24     -26.28
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  50   2   2 100   0  100000   2013  2 27  0120   3  17   65160      29.24     -26.43      -0.20
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  51  34 100 1000  13   2  27   0 120   0   0   3  17   1   65160      23.94     -27.75
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  51   2   3 100   0  100000   2013  2 27  0120   3  17   65160      26.19     -27.75      -4.91
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  52   1   1    0  13   2  27   0 120   0   0   3  17   1   65160  106506.70   51689.10
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  52   3   0   1   0       0   2013  2 27  0120   3  17   65160  106506.70   51689.10   76245.90
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  53  11 112   10  13   2  27   0 120   0   0   3  17   1   65160     312.41     223.01
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  53   0   0 106   2       0   2013  2 27  0120   3  17   65160     312.41       0.00     252.66
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  54 144 112   10  13   2  27   0 120   0   0   3  17   1   65160       1.00       0.04
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  54   0 192 106   2       0   2013  2 27  0120   3  17   65160       1.00       0.00       1.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  55  65   1    0  13   2  27   0 120   0   0   3  17   1   65160     236.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  55   1  13   1   0       0   2013  2 27  0120   3  17   65160     236.00       0.00     106.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  56  66   1    0  13   2  27   0 120   0   0   3  17   1   65160       1.34       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  56   1  11   1   0       0   2013  2 27  0120   3  17   65160       1.34       0.00       1.03
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  57  11 105    2  13   2  27   0 120   0   0   3  17   1   65160     308.83     211.66
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  57   0   0 103   0       2   2013  2 27  0120   3  17   65160     308.83     211.66     232.41
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  58  52 105    2  13   2  27   0 120   0   0   3  17   1   65160     100.00       4.70
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  58   1   1 103   0       2   2013  2 27  0120   3  17   65160     100.00       4.40      89.50
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  59  15 105    2  13   2  27   0 114 120   2   3  17   1   65160     313.10     214.50
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  59   0   4 103   0       2   2013  2 27  0114   3  17   65160     313.10     213.20     233.40
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  60  16 105    2  13   2  27   0 114 120   2   3  17   1   65160     306.89     211.21
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  60   0   5 103   0       2   2013  2 27  0114   3  17   65160     308.11     211.21     231.08
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  61  33 105   10  13   2  27   0 120   0   0   3  17   1   65160      26.53     -23.59
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  61   2   2 103   0      10   2013  2 27  0120   3  17   65160      26.53     -24.04      -0.08
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  62  34 105   10  13   2  27   0 120   0   0   3  17   1   65160      21.49     -22.10
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  62   2   3 103   0      10   2013  2 27  0120   3  17   65160      21.79     -24.65      -4.52
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  63  61   1    0  13   2  27   0 114 120   4   3  17   1   65160      52.75       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  63   1   8   1   0       0   2013  2 27  0114   3  17   65160      52.75       0.00       0.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  64 143   1    0  13   2  27   0 114 120   3   3  17   1   65160       1.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  64   1 195   1   0       0   2013  2 27  0114   3  17   65160       1.00       0.00       0.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  65 142   1    0  13   2  27   0 114 120   3   3  17   1   65160       0.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  65   1 194   1   0       0   2013  2 27  0114   3  17   65160       1.00       0.00       0.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  66 141   1    0  13   2  27   0 114 120   3   3  17   1   65160       1.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  66   1 193   1   0       0   2013  2 27  0114   3  17   65160       1.00       0.00       0.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  67 140   1    0  13   2  27   0 114 120   3   3  17   1   65160       1.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  67   1 192   1   0       0   2013  2 27  0114   3  17   65160       1.00       0.00       0.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  68 121   1    0  13   2  27   0 114 120   3   3  17   1   65160     946.00     -75.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  68   0  10   1   0       0   2013  2 27  0114   3  17   65160     946.00     -78.00      -1.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  69 122   1    0  13   2  27   0 114 120   3   3  17   1   65160     782.00    -106.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  69   0  11   1   0       0   2013  2 27  0114   3  17   65160     782.00    -117.00     -43.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  70  54 200    0  13   2  27   0 120   0   0   3  17   1   65160      70.70       0.20
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  70   1   3 200   0       0   2013  2 27  0120   3  17   65160      72.70       0.00       0.30
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  71  71 200    0  13   2  27   0 114 120   3   3  17   1   65160     100.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  71   6   1 200   0       0   2013  2 27  0114   3  17   65160     100.00       0.00       8.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  72 204   1    0  13   2  27   0 114 120   3   3  17   1   65160     968.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  72   4 192   1   0       0   2013  2 27  0114   3  17   65160     968.00       0.00      26.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  73 205   1    0  13   2  27   0 114 120   3   3  17   1   65160     480.00      74.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  73   5 192   1   0       0   2013  2 27  0114   3  17   65160     480.00      74.00      96.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  74 211   1    0  13   2  27   0 114 120   3   3  17   1   65160     333.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  74   4 193   1   0       0   2013  2 27  0114   3  17   65160     353.00       0.00      24.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  75 212   1    0  13   2  27   0 114 120   3   3  17   1   65160     582.00     100.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  75   5 193   1   0       0   2013  2 27  0114   3  17   65160     582.00      99.00     149.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  76 212   8    0  13   2  27   0 114 120   3   3  17   1   65160     345.00      96.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  76   5 193   8   0       0   2013  2 27  0114   3  17   65160     345.00      96.00     147.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  77 157 11646080  13   2  27   0 120   0   0   3  17   1   65160    3030.00       0.00
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  77   7   6 108   0   18000   2013  2 27  0120   3  17   65160    3030.00       0.00       0.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  78 156 11646080  13   2  27   0 120   0   0   3  17   1   65160       0.00    -744.30
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  78   7   7 108   0   18000   2013  2 27  0120   3  17   65160       0.00    -744.30       0.00
+ 
+ REC  PD5 PD6 PD7 YEAR MN  DY  HR  F1  F2  FU  E2  E3  E4   LEN      MAX        MIN 
+  79   2 102    0  13   2  27   0 120   0   0   3  17   1   65160  106270.00   94248.60
+ REC PD1 PD2 PD10 PD11  PD12  YEAR MN DY HR FHR E16 E17   LEN      MAX      MIN      EXAMPLE
+  79   3   1 101   0       0   2013  2 27  0120   3  17   65160  106280.80   94248.60  104265.60
+ 

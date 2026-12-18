@@ -1,0 +1,28 @@
+tar old account files and scp to new mechine, the modification date are saved
+ tar -cvf /ptmp/wx20cb/uhome.tar *
+ scp dew:/ptmp/wx20cb/uhome.tar .
+
+in new mechine, cd to .ssh directory, type
+
+chmod 700 .ssh
+
+ssh-keygen -t rsa
+
+id_rsa           id_rsa.pub are created
+
+edit authorized_keys on cirrus, copy id_rsa.pub (on dew) to authorized_keys on cirrus
+edit authorized_keys on dew, copy id_rsa.pub (on cirrus) to authorized_keys on dew
+
+ssh wx20yz@cirrus
+
+
+*******************
+
+the dew products are mirrored to cirrus in
+/p5com/gens/prod
+
+the products in /com/gens/prod in cirrus start from cold start, and from july, they will be
+thought to be official products. need to check the products including file number and etc.
+
+
+

@@ -1,0 +1,211 @@
+#!/bin/ksh
+# IBM_PROLOG_BEGIN_TAG 
+# This is an automatically generated prolog. 
+#  
+#  
+#  
+# Licensed Materials - Property of IBM 
+#  
+# (C) COPYRIGHT International Business Machines Corp. 1997,2006 
+# All Rights Reserved 
+#  
+# US Government Users Restricted Rights - Use, duplication or 
+# disclosure restricted by GSA ADP Schedule Contract with IBM Corp. 
+#  
+# IBM_PROLOG_END_TAG 
+# 5765-D93 (C) COPYRIGHT IBM CORP 1997,1999
+# All Rights Reserved
+# Licensed Materials - Property of IBM
+#
+# US Government Users Restricted Rights - Use, duplication or disclosure
+# restricted by GSA ADP Schedule Contract with IBM Corp.
+#
+# set -o verbose
+# set -o xtrace
+
+# If MP_PREFIX is unset or null, _BASE evaluates to /usr/lpp/ppe.poe
+# If MP_PREFIX is set, _BASE evaluates to $MP_PREFIX/ppe.poe
+
+# If called with no arguments, echo a syntax summary
+if [ $# -eq 0 ]
+  then
+# Display the man pages
+  if [ -r /usr/man/cat1/mpxlf90_r.1 ]
+  then
+    /usr/bin/more -c /usr/man/cat1/mpxlf90_r.1
+  else
+    echo "No help available for command mpxlf90_r"
+  fi
+  exit 1
+fi
+
+# Support for PE Benchmarker tracing is as follows:
+#
+#  - If the MP_UTE flag is set to "YES", then we look for the presence of
+#    the library /usr/lpp/ppe.perf/lib/libute_r.a.  If this library is
+#    present, then we add the following linker options:
+#    "-lute_r -L/usr/lpp/ppe.perf/lib -bE:/usr/lpp/ppe.perf/lib/libute_r.exp".
+#    If the MP_UTE flag is set but the UTE library is not present we do
+#    nothing.
+
+typeset -u MP_UTE=$MP_UTE
+
+if [[ "$MP_UTE" = "YES" ]]
+then
+  if [[ -f /usr/lpp/ppe.perf/lib/libute_r.a ]] &&
+     [[ -f /usr/lpp/ppe.perf/lib/libute_r.exp ]]
+  then
+    _USE_UTE="YES"
+  else
+    echo "PE Benchmarker library not found"
+    echo
+  fi
+fi
+
+# Support for PE Byte Count Profiling:
+#  - If the MP_BYTECOUNT flag is set, we will add the appropriate library      
+#    linker options to include the MPI or LAPI byte count profiling    
+#    libraries.   The only valid values are "MPI" or "LAPI" -- if any other
+#    value is specified, an error message will be displayed and the script    
+#    will terminate immediately.
+
+typeset -u MP_BYTECOUNT=$MP_BYTECOUNT
+
+if [[ "$MP_BYTECOUNT" != "" ]]
+then
+	if [[ "$MP_BYTECOUNT" = "MPI" ]]
+	then
+    	_USE_MPI_BYTECOUNT="YES"
+  	else
+		if [[ "$MP_BYTECOUNT" = "LAPI" ]]
+		then
+    			_USE_LAPI_BYTECOUNT="YES"
+  		else
+			if [[ "$MP_BYTECOUNT" = "BOTH" ]]
+			then
+    				_USE_LAPI_BYTECOUNT="YES"
+    				_USE_MPI_BYTECOUNT="YES"
+  			else
+    				echo "Invalid MP_BYTECOUNT value set: " $MP_BYTECOUNT
+    				echo "..Compile terminated. "
+				exit 1
+  			fi
+  		fi
+	fi
+fi
+
+_BASE=${MP_PREFIX:-/usr/lpp}/ppe.poe
+ 
+_LIBROOT=$_BASE/lib
+_LIBR="-L$_LIBROOT "
+_LIBD="-L$_LIBROOT/ip"
+_LIB_THREADS="-L$_LIBROOT/threads"
+
+_LIB="$_LIB_THREADS $_LIBR $_LIBD"
+ 
+_INCLUDE=$_BASE/include
+
+_STANZA=mpxlf90_r
+_FLAGS=
+_CFGFILE=
+ 
+_LAPI_BASE=${MP_PREFIX:-/opt}/rsct/lapi
+_LAPI_BASE_CSS_INCDIR64=${MP_PREFIX:-/usr/lpp}/ssp/css/aix52/include64
+_LAPI_INCDIR=$_LAPI_BASE/include
+_LAPI_INCDIR64=$_LAPI_BASE/include64
+_LAPI_LIBDIR=$_LAPI_BASE/lib
+_LAPI_LINK=/usr/lib/liblapi_r.a
+#
+# If the LAPI library exists on this machine as a symbolic
+# link from /usr/lib, assume LAPI is installed and go ahead
+# add the appropriate LAPI compile flags.
+#
+if [ -L $_LAPI_LINK ]
+then
+        #
+        # Since the LAPI library will be linked to /usr/lib,
+        # no -L flag is required here for successful compilation.
+        # Also, the flag isn't needed to ensure that the loader
+        # finds the library at runtime since the /usr/lib link exists.
+        #
+        _FLAGS="-I$_LAPI_INCDIR -llapi_r"
+fi
+
+_ENTRY_FLAG=
+_MPI64=
+_QBITMODESET=NO 
+
+opts=
+args=$#
+while [ $args -gt 0 ]
+do
+ param=$1   
+ shift
+ args=`expr $args - 1`
+ case $param in
+#
+#
+ *\ *|*\"*) opts="$opts '$param'" ;;
+ -v) opts="$opts $param " ; MP_VERBOSE=YES ;;
+ -q32) _QBITMODESET=32 ;;
+ -q64) _QBITMODESET=64 ;;
+ *) opts="$opts $param " ;;
+ esac
+done
+
+# S01:  Check for object mode setting for 64-bit MPI headers 
+# S02:  have -q64 or -q32 override object mode setting
+
+case $_QBITMODESET in
+  32) opts="$opts -q32" ;;
+  64) opts="$opts -q64"
+      _MPI64=YES
+      _FLAGS="-I$_LAPI_INCDIR64 -I$_LAPI_BASE_CSS_INCDIR64 $_FLAGS"
+    ;;
+  *) if [[ "$OBJECT_MODE" = "64" ]] 
+     then
+        _MPI64=YES
+        _FLAGS="-I$_LAPI_INCDIR64 -I$_LAPI_BASE_CSS_INCDIR64 $_FLAGS"
+     fi
+    ;;
+esac
+
+  _CMD="xlf90_r"
+  if [[ $MP_PREFIX = "" ]]
+  then
+    _LIB=""
+  else 
+    _FLAGS="-I$_INCLUDE $_FLAGS "
+  fi
+
+
+# Need different path to mpif.h for threaded applications
+# Check for 64 Bit MPI usage.  If programs are 64 bit, we need to
+# include Fortran MPI header file from the appropriate directory.
+if [ "$_MPI64" = "YES" ]; then
+    _THRD_INCLUDE=$_BASE/include/thread64
+else
+    _THRD_INCLUDE=$_BASE/include/thread
+fi
+
+# Add UTE lib if necessary
+if [[ "$_USE_UTE" = "YES" ]]; then
+    _FLAGS="-lute_r -L/usr/lpp/ppe.perf/lib -bE:/usr/lpp/ppe.perf/lib/libute_r.exp $_FLAGS"
+fi
+
+# Add MP_BYTECOUNT library if necessary
+if [[ "$_USE_MPI_BYTECOUNT" = "YES" ]]; then
+    _FLAGS="-lmpicount_r -L/usr/lpp/ppe.perf/lib $_FLAGS"
+fi
+if [[ "$_USE_LAPI_BYTECOUNT" = "YES" ]]; then
+    _FLAGS="-llapicount_r -L/usr/lpp/ppe.perf/lib $_FLAGS"
+fi
+ 
+if [ "$MP_VERBOSE" = "YES" ]; then
+	echo $_CMD -F$_CFGFILE:$_STANZA $opts -I$_THRD_INCLUDE $_FLAGS $_LIB 
+fi
+
+eval "$_CMD -F$_CFGFILE:$_STANZA $opts -I$_THRD_INCLUDE $_FLAGS $_LIB" 
+rc=$?
+ 
+exit $rc
